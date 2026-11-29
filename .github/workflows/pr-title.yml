@@ -25,10 +25,19 @@ jobs:
         env:
           # Passed through the environment, never interpolated into the script.
           TITLE: ${{ github.event.pull_request.title }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        # Dependabot copies its commit prefix (`ci` in .github/dependabot.yml) into the pull
+        # request title. Hidden types (`ci`, `chore`, without `!`) add no changelog entry in
+        # release-please-config.json, so allow them for dependabot[bot] while still rejecting
+        # visible or breaking titles that would duplicate release notes.
         # The types are the ones release-please's splitMessages (src/commit.ts) separates into
         # their own change, plus deps, which it can release. Like that pattern, a type only
         # counts when ": " with a space follows it.
         run: |
+          if [ "$AUTHOR" = "dependabot[bot]" ] && printf '%s\n' "$TITLE" | grep -qiE '^(ci|chore)(\([^)]*\))?: '; then
+            echo "Dependabot pull request uses a hidden conventional type."
+            exit 0
+          fi
           if printf '%s\n' "$TITLE" | grep -qiE '^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert|deps)(\([^)]*\))?!?: '; then
             echo "::error title=Pull request title::Write the title as a plain sentence, for example 'Declare the DTCG 2025.10 version in the resolver'. The commits keep the conventional messages: the merge commit copies the title, and release-please would list the change twice."
             exit 1
