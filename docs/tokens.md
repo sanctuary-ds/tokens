@@ -10,7 +10,7 @@ Almost every token is a custom property prefixed `--san-`; [pigments](#pigments)
 .button {
   background: var(--san-glaze-sheen), var(--san-glaze-bg);
   color: var(--san-glaze-fg);
-  border: var(--san-border-width-hairline) solid var(--san-glaze-border);
+  border: var(--san-border-width-sm) solid var(--san-glaze-border);
   border-radius: var(--san-radius-sm);
   box-shadow: var(--san-glaze-glow), var(--san-elevation-1);
   backdrop-filter: var(--san-glaze-blur);

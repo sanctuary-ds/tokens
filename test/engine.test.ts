@@ -575,3 +575,34 @@ test('size scale includes xs control/icon, target.min, and dedicated foundation/
   assert.deepEqual(Object.keys(sizeFile.size.control).filter((k) => !k.startsWith('$')), ['xs', 'sm', 'md', 'lg']);
   assert.deepEqual(Object.keys(sizeFile.size.icon).filter((k) => !k.startsWith('$')), ['xs', 'sm', 'md', 'lg']);
 });
+
+test('foundation units and naming cleanup: border.width (sm/md/lg), space (px in px, 0-5), radius.full in px', () => {
+  const css = emitCss(palette, tokens);
+
+  assert.match(css, /--san-border-width-sm: 1px;/);
+  assert.match(css, /--san-border-width-md: 2px;/);
+  assert.match(css, /--san-border-width-lg: 3px;/);
+  assert.doesNotMatch(css, /--san-border-width-(hairline|came|heavy)\b/);
+
+  assert.match(css, /--san-space-px: 1px;/);
+  assert.match(css, /--san-space-0-5: 0\.125rem;/);
+  assert.doesNotMatch(css, /--san-space-half\b/);
+
+  assert.match(css, /--san-radius-full: 9999px;/);
+
+  const spaceFile = tokens.files['foundation/space.tokens.json'] as {
+    space: Record<string, { $value?: { value: number; unit: string } }>;
+  };
+  assert.deepEqual(spaceFile.space.px.$value, { value: 1, unit: 'px' });
+  assert.deepEqual(spaceFile.space['0-5'].$value, { value: 0.125, unit: 'rem' });
+  assert.ok(!('half' in spaceFile.space), 'space.half must not exist');
+  assert.deepEqual(
+    Object.keys(spaceFile.space).filter((k) => !k.startsWith('$')).sort(),
+    ['0', '0-5', '1', '1-5', '10', '12', '16', '2', '2-5', '20', '24', '3', '32', '4', '5', '6', '8', 'px'],
+  );
+
+  const shapeFile = tokens.files['foundation/shape.tokens.json'] as {
+    radius: Record<string, { $value?: { value: number; unit: string } }>;
+  };
+  assert.deepEqual(shapeFile.radius.full.$value, { value: 9999, unit: 'px' });
+});

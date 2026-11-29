@@ -39,28 +39,28 @@
     },
     "full": {
       "$value": {
-        "value": 624.9375,
-        "unit": "rem"
+        "value": 9999,
+        "unit": "px"
       }
     }
   },
   "border": {
     "width": {
       "$type": "dimension",
-      "hairline": {
+      "sm": {
         "$value": {
           "value": 1,
           "unit": "px"
         }
       },
-      "came": {
+      "md": {
         "$value": {
           "value": 2,
           "unit": "px"
         },
         "$description": "The lead line between two panes."
       },
-      "heavy": {
+      "lg": {
         "$value": {
           "value": 3,
           "unit": "px"

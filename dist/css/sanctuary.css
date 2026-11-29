@@ -16,8 +16,8 @@
   --san-space-20: 5rem;
   --san-space-24: 6rem;
   --san-space-32: 8rem;
-  --san-space-px: 0.0625rem;
-  --san-space-half: 0.125rem;
+  --san-space-px: 1px;
+  --san-space-0-5: 0.125rem;
   --san-space-1-5: 0.375rem;
   --san-space-2-5: 0.625rem;
   --san-size-control-xs: 1.5rem;
@@ -43,10 +43,10 @@
   --san-radius-md: 0.5rem;
   --san-radius-lg: 0.75rem;
   --san-radius-xl: 1.25rem;
-  --san-radius-full: 624.9375rem;
-  --san-border-width-hairline: 1px;
-  --san-border-width-came: 2px;
-  --san-border-width-heavy: 3px;
+  --san-radius-full: 9999px;
+  --san-border-width-sm: 1px;
+  --san-border-width-md: 2px;
+  --san-border-width-lg: 3px;
   --san-font-family-display: "Cormorant Garamond", Cormorant, "EB Garamond", Georgia, serif;
   --san-font-family-text: "Hanken Grotesk", Inter, system-ui, sans-serif;
   --san-font-family-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, monospace;

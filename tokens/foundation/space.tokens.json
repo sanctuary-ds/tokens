@@ -87,11 +87,11 @@
     "$type": "dimension",
     "px": {
       "$value": {
-        "value": 0.0625,
-        "unit": "rem"
+        "value": 1,
+        "unit": "px"
       }
     },
-    "half": {
+    "0-5": {
       "$value": {
         "value": 0.125,
         "unit": "rem"

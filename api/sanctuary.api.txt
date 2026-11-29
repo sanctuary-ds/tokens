@@ -46,9 +46,9 @@ css --san-blur-lg
 css --san-blur-md
 css --san-blur-sm
 css --san-border-disabled
-css --san-border-width-came
-css --san-border-width-hairline
-css --san-border-width-heavy
+css --san-border-width-lg
+css --san-border-width-md
+css --san-border-width-sm
 css --san-cast-lg
 css --san-cast-md
 css --san-cast-sm
@@ -224,6 +224,7 @@ css --san-size-icon-xs
 css --san-size-measure
 css --san-size-target-min
 css --san-space-0
+css --san-space-0-5
 css --san-space-1
 css --san-space-1-5
 css --san-space-10
@@ -239,7 +240,6 @@ css --san-space-4
 css --san-space-5
 css --san-space-6
 css --san-space-8
-css --san-space-half
 css --san-space-px
 css --san-state-layer-focus
 css --san-state-layer-hover
@@ -991,9 +991,9 @@ token foundation/motion.tokens.json ease.enter
 token foundation/motion.tokens.json ease.exit
 token foundation/motion.tokens.json ease.linear
 token foundation/motion.tokens.json ease.standard
-token foundation/shape.tokens.json border.width.came
-token foundation/shape.tokens.json border.width.hairline
-token foundation/shape.tokens.json border.width.heavy
+token foundation/shape.tokens.json border.width.lg
+token foundation/shape.tokens.json border.width.md
+token foundation/shape.tokens.json border.width.sm
 token foundation/shape.tokens.json radius.full
 token foundation/shape.tokens.json radius.lg
 token foundation/shape.tokens.json radius.md
@@ -1012,6 +1012,7 @@ token foundation/size.tokens.json size.icon.xs
 token foundation/size.tokens.json size.measure
 token foundation/size.tokens.json size.target.min
 token foundation/space.tokens.json space.0
+token foundation/space.tokens.json space.0-5
 token foundation/space.tokens.json space.1
 token foundation/space.tokens.json space.1-5
 token foundation/space.tokens.json space.10
@@ -1027,7 +1028,6 @@ token foundation/space.tokens.json space.4
 token foundation/space.tokens.json space.5
 token foundation/space.tokens.json space.6
 token foundation/space.tokens.json space.8
-token foundation/space.tokens.json space.half
 token foundation/space.tokens.json space.px
 token foundation/typography.tokens.json font.family.display
 token foundation/typography.tokens.json font.family.inscription
