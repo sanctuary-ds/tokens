@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.gilt.lume}"
     },
-    "ink": {
-      "$value": "{glass.gilt.ink}"
+    "text": {
+      "$value": "{glass.gilt.text}"
     },
-    "pane": {
-      "$value": "{glass.gilt.pane}"
+    "container": {
+      "$value": "{glass.gilt.container}"
     },
     "on": {
       "$value": "{glass.gilt.on}"
     },
-    "on-pane": {
-      "$value": "{glass.gilt.on-pane}"
+    "on-container": {
+      "$value": "{glass.gilt.on-container}"
     }
   }
 }

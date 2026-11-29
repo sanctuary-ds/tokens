@@ -84,9 +84,9 @@ const transparentShadow = '0 0 0 0 transparent';
 
 const windowGradient = ([a, b, c]: string[]): string => `linear-gradient(160deg in oklch, ${a}, ${b} 55%, ${c})`;
 
-// The default window: one pigment, from its pane through to its lume.
+// The default window: one pigment, from its container through to its lume.
 const monoStops: Declaration[] = [
-  ['--san-window-a', 'var(--san-accent-pane)'],
+  ['--san-window-a', 'var(--san-accent-container)'],
   ['--san-window-b', 'var(--san-accent)'],
   ['--san-window-c', 'var(--san-accent-lume)'],
 ];
@@ -109,7 +109,7 @@ const glazeModes: Record<string, (source: string, prefix: string) => Declaration
     [`--san-${prefix}glaze-bg`, `var(--san-${source})`],
     [
       `--san-${prefix}glaze-bg-hover`,
-      `color-mix(in oklab, var(--san-${source}), light-dark(var(--san-${source}-ink), var(--san-${source}-lume)) 55%)`,
+      `color-mix(in oklab, var(--san-${source}), light-dark(var(--san-${source}-text), var(--san-${source}-lume)) 55%)`,
     ],
     [`--san-${prefix}glaze-fg`, `var(--san-${source}-on)`],
     [`--san-${prefix}glaze-border`, 'transparent'],
@@ -120,7 +120,7 @@ const glazeModes: Record<string, (source: string, prefix: string) => Declaration
   flashed: (source, prefix) => [
     [`--san-${prefix}glaze-bg`, mix(source, 20)],
     [`--san-${prefix}glaze-bg-hover`, mix(source, 32)],
-    [`--san-${prefix}glaze-fg`, `var(--san-${source}-on-pane)`],
+    [`--san-${prefix}glaze-fg`, `var(--san-${source}-on-container)`],
     [`--san-${prefix}glaze-border`, mix(source, 60)],
     [`--san-${prefix}glaze-sheen`, `linear-gradient(135deg, ${mix(`${source}-lume`, 30)}, transparent 45%, ${mix(source, 14)})`],
     [`--san-${prefix}glaze-glow`, `var(--san-${prefix}cast-sm)`],
@@ -130,7 +130,7 @@ const glazeModes: Record<string, (source: string, prefix: string) => Declaration
     [`--san-${prefix}glaze-bg`, 'var(--san-surface-raised-2)'],
     [`--san-${prefix}glaze-bg-hover`, 'var(--san-surface-raised-4)'],
     [`--san-${prefix}glaze-fg`, 'var(--san-text)'],
-    [`--san-${prefix}glaze-border`, `color-mix(in oklab, var(--san-${source}) 75%, var(--san-lead-strong))`],
+    [`--san-${prefix}glaze-border`, `color-mix(in oklab, var(--san-${source}) 75%, var(--san-border-strong))`],
     [`--san-${prefix}glaze-sheen`, 'none'],
     [`--san-${prefix}glaze-glow`, transparentShadow],
     [`--san-${prefix}glaze-blur`, 'none'],
@@ -158,9 +158,9 @@ function derived(opacity: TokenNode): Declaration[] {
     ['--san-focus-ring-color', 'var(--san-accent)'],
     ['--san-focus-ring', 'var(--san-focus-ring-width) solid var(--san-focus-ring-color)'],
     ['--san-surface-disabled', 'color-mix(in oklab, var(--san-text) calc(var(--san-opacity-disabled-container) * 100%), transparent)'],
-    ['--san-border-disabled', 'color-mix(in oklab, var(--san-lead-strong) calc(var(--san-opacity-disabled-content) * 100%), transparent)'],
-    ['--san-selection-bg', 'var(--san-accent-pane)'],
-    ['--san-selection-fg', 'var(--san-accent-on-pane)'],
+    ['--san-border-disabled', 'color-mix(in oklab, var(--san-border-strong) calc(var(--san-opacity-disabled-content) * 100%), transparent)'],
+    ['--san-selection-bg', 'var(--san-accent-container)'],
+    ['--san-selection-fg', 'var(--san-accent-on-container)'],
     ...STATE_LAYERS.map(stateLayer),
     ...windowModeStops[DEFAULT_WINDOW],
     ['--san-window', windowGradient(['a', 'b', 'c'].map((stop) => `var(--san-window-${stop})`))],

@@ -9,11 +9,11 @@ Six parts of the published package are public. Each one appears in the [API repo
 | Part | Example | Report prefix |
 |------|---------|---------------|
 | Entry points in `exports` | `@sanctuary-ds/tokens/css` | `export` |
-| Custom properties the stylesheet declares | `--san-accent-ink` | `css` |
+| Custom properties the stylesheet declares | `--san-accent-text` | `css` |
 | Theme attributes and their values | `data-san-flavor="vespers"` | `attribute` |
 | Keys of the palette, in its module and in `palette.json`, and the ids of its flavors, pigments, windows, window modes, glazings and fonts | `flavors.<flavor>.colors.surface.hex` | `palette` |
 | Types the palette module exports | `FlavorId` | `type` |
-| DTCG files and the token paths in them | `semantic.tokens.json` `danger.ink` | `file`, `token` |
+| DTCG files and the token paths in them | `semantic.tokens.json` `danger.text` | `file`, `token` |
 
 Not public: custom properties with the private `--_san-` prefix, such as the pigment ramps `--_san-pigment-<p>-<tone>` and the harmony stops `--_san-harmony-a` to `-c` behind the harmonic window; the values (hex codes, OKLCH components, durations, font stacks), descriptions and notes, the order of rules in the stylesheet, and everything outside the package, such as `src/`, `scripts/` and `test/`.
 

@@ -106,7 +106,7 @@
             85
           ]
         },
-        "lead-soft": {
+        "border-subtle": {
           "hex": "#dbd5c9",
           "oklch": [
             0.875,
@@ -114,7 +114,7 @@
             85
           ]
         },
-        "lead": {
+        "border": {
           "hex": "#b9b4a7",
           "oklch": [
             0.77,
@@ -122,7 +122,7 @@
             85
           ]
         },
-        "lead-strong": {
+        "border-strong": {
           "hex": "#686358",
           "oklch": [
             0.5,
@@ -130,7 +130,7 @@
             85
           ]
         },
-        "lead-came": {
+        "border-came": {
           "hex": "#231f15",
           "oklch": [
             0.24,
@@ -181,7 +181,7 @@
             24
           ]
         },
-        "glass-ruby-ink": {
+        "glass-ruby-text": {
           "hex": "#95101d",
           "oklch": [
             0.43,
@@ -189,7 +189,7 @@
             24
           ]
         },
-        "glass-ruby-pane": {
+        "glass-ruby-container": {
           "hex": "#fee4e2",
           "oklch": [
             0.94,
@@ -205,7 +205,7 @@
             24
           ]
         },
-        "glass-ruby-on-pane": {
+        "glass-ruby-on-container": {
           "hex": "#6c0812",
           "oklch": [
             0.34,
@@ -229,7 +229,7 @@
             47
           ]
         },
-        "glass-ember-ink": {
+        "glass-ember-text": {
           "hex": "#7f380a",
           "oklch": [
             0.43,
@@ -237,7 +237,7 @@
             47
           ]
         },
-        "glass-ember-pane": {
+        "glass-ember-container": {
           "hex": "#fee5da",
           "oklch": [
             0.94,
@@ -253,7 +253,7 @@
             47
           ]
         },
-        "glass-ember-on-pane": {
+        "glass-ember-on-container": {
           "hex": "#5c2604",
           "oklch": [
             0.34,
@@ -277,7 +277,7 @@
             70
           ]
         },
-        "glass-amber-ink": {
+        "glass-amber-text": {
           "hex": "#70440a",
           "oklch": [
             0.43,
@@ -285,7 +285,7 @@
             66.37
           ]
         },
-        "glass-amber-pane": {
+        "glass-amber-container": {
           "hex": "#fee7ce",
           "oklch": [
             0.94,
@@ -301,7 +301,7 @@
             70
           ]
         },
-        "glass-amber-on-pane": {
+        "glass-amber-on-container": {
           "hex": "#512f04",
           "oklch": [
             0.34,
@@ -325,7 +325,7 @@
             93
           ]
         },
-        "glass-gilt-ink": {
+        "glass-gilt-text": {
           "hex": "#644c0a",
           "oklch": [
             0.43,
@@ -333,7 +333,7 @@
             85.74
           ]
         },
-        "glass-gilt-pane": {
+        "glass-gilt-container": {
           "hex": "#f6ebc8",
           "oklch": [
             0.94,
@@ -349,7 +349,7 @@
             93
           ]
         },
-        "glass-gilt-on-pane": {
+        "glass-gilt-on-container": {
           "hex": "#493404",
           "oklch": [
             0.34,
@@ -373,7 +373,7 @@
             142
           ]
         },
-        "glass-verdure-ink": {
+        "glass-verdure-text": {
           "hex": "#12610b",
           "oklch": [
             0.43,
@@ -381,7 +381,7 @@
             142
           ]
         },
-        "glass-verdure-pane": {
+        "glass-verdure-container": {
           "hex": "#d9f4d5",
           "oklch": [
             0.94,
@@ -397,7 +397,7 @@
             142
           ]
         },
-        "glass-verdure-on-pane": {
+        "glass-verdure-on-container": {
           "hex": "#094505",
           "oklch": [
             0.34,
@@ -421,7 +421,7 @@
             172
           ]
         },
-        "glass-viridian-ink": {
+        "glass-viridian-text": {
           "hex": "#0d5e4b",
           "oklch": [
             0.43,
@@ -429,7 +429,7 @@
             172
           ]
         },
-        "glass-viridian-pane": {
+        "glass-viridian-container": {
           "hex": "#d2f4e8",
           "oklch": [
             0.94,
@@ -445,7 +445,7 @@
             172
           ]
         },
-        "glass-viridian-on-pane": {
+        "glass-viridian-on-container": {
           "hex": "#064234",
           "oklch": [
             0.34,
@@ -469,7 +469,7 @@
             228
           ]
         },
-        "glass-azure-ink": {
+        "glass-azure-text": {
           "hex": "#0d5872",
           "oklch": [
             0.43,
@@ -477,7 +477,7 @@
             228
           ]
         },
-        "glass-azure-pane": {
+        "glass-azure-container": {
           "hex": "#d4f0fe",
           "oklch": [
             0.94,
@@ -493,7 +493,7 @@
             228
           ]
         },
-        "glass-azure-on-pane": {
+        "glass-azure-on-container": {
           "hex": "#063e51",
           "oklch": [
             0.34,
@@ -517,7 +517,7 @@
             259
           ]
         },
-        "glass-cobalt-ink": {
+        "glass-cobalt-text": {
           "hex": "#094aa4",
           "oklch": [
             0.43,
@@ -525,7 +525,7 @@
             259
           ]
         },
-        "glass-cobalt-pane": {
+        "glass-cobalt-container": {
           "hex": "#e1ecfe",
           "oklch": [
             0.94,
@@ -541,7 +541,7 @@
             259
           ]
         },
-        "glass-cobalt-on-pane": {
+        "glass-cobalt-on-container": {
           "hex": "#043377",
           "oklch": [
             0.34,
@@ -565,7 +565,7 @@
             281
           ]
         },
-        "glass-indigo-ink": {
+        "glass-indigo-text": {
           "hex": "#4539a9",
           "oklch": [
             0.43,
@@ -573,7 +573,7 @@
             281
           ]
         },
-        "glass-indigo-pane": {
+        "glass-indigo-container": {
           "hex": "#e7eafe",
           "oklch": [
             0.94,
@@ -589,7 +589,7 @@
             281
           ]
         },
-        "glass-indigo-on-pane": {
+        "glass-indigo-on-container": {
           "hex": "#30267d",
           "oklch": [
             0.34,
@@ -613,7 +613,7 @@
             306
           ]
         },
-        "glass-amethyst-ink": {
+        "glass-amethyst-text": {
           "hex": "#682a98",
           "oklch": [
             0.43,
@@ -621,7 +621,7 @@
             306
           ]
         },
-        "glass-amethyst-pane": {
+        "glass-amethyst-container": {
           "hex": "#f1e6fe",
           "oklch": [
             0.94,
@@ -637,7 +637,7 @@
             306
           ]
         },
-        "glass-amethyst-on-pane": {
+        "glass-amethyst-on-container": {
           "hex": "#4a1a6f",
           "oklch": [
             0.34,
@@ -661,7 +661,7 @@
             342
           ]
         },
-        "glass-murrey-ink": {
+        "glass-murrey-text": {
           "hex": "#861a68",
           "oklch": [
             0.43,
@@ -669,7 +669,7 @@
             342
           ]
         },
-        "glass-murrey-pane": {
+        "glass-murrey-container": {
           "hex": "#fee2f2",
           "oklch": [
             0.94,
@@ -685,7 +685,7 @@
             342
           ]
         },
-        "glass-murrey-on-pane": {
+        "glass-murrey-on-container": {
           "hex": "#610d4b",
           "oklch": [
             0.34,
@@ -709,7 +709,7 @@
             3
           ]
         },
-        "glass-rose-ink": {
+        "glass-rose-text": {
           "hex": "#882448",
           "oklch": [
             0.43,
@@ -717,7 +717,7 @@
             3
           ]
         },
-        "glass-rose-pane": {
+        "glass-rose-container": {
           "hex": "#fee3e9",
           "oklch": [
             0.94,
@@ -733,7 +733,7 @@
             3
           ]
         },
-        "glass-rose-on-pane": {
+        "glass-rose-on-container": {
           "hex": "#631632",
           "oklch": [
             0.34,
@@ -757,7 +757,7 @@
             259
           ]
         },
-        "accent-ink": {
+        "accent-text": {
           "hex": "#094aa4",
           "oklch": [
             0.43,
@@ -765,7 +765,7 @@
             259
           ]
         },
-        "accent-pane": {
+        "accent-container": {
           "hex": "#e1ecfe",
           "oklch": [
             0.94,
@@ -781,7 +781,7 @@
             259
           ]
         },
-        "accent-on-pane": {
+        "accent-on-container": {
           "hex": "#043377",
           "oklch": [
             0.34,
@@ -933,7 +933,7 @@
             24
           ]
         },
-        "danger-ink": {
+        "danger-text": {
           "hex": "#95101d",
           "oklch": [
             0.43,
@@ -941,7 +941,7 @@
             24
           ]
         },
-        "danger-pane": {
+        "danger-container": {
           "hex": "#fee4e2",
           "oklch": [
             0.94,
@@ -957,7 +957,7 @@
             24
           ]
         },
-        "danger-on-pane": {
+        "danger-on-container": {
           "hex": "#6c0812",
           "oklch": [
             0.34,
@@ -981,7 +981,7 @@
             70
           ]
         },
-        "warning-ink": {
+        "warning-text": {
           "hex": "#70440a",
           "oklch": [
             0.43,
@@ -989,7 +989,7 @@
             66.37
           ]
         },
-        "warning-pane": {
+        "warning-container": {
           "hex": "#fee7ce",
           "oklch": [
             0.94,
@@ -1005,7 +1005,7 @@
             70
           ]
         },
-        "warning-on-pane": {
+        "warning-on-container": {
           "hex": "#512f04",
           "oklch": [
             0.34,
@@ -1029,7 +1029,7 @@
             142
           ]
         },
-        "success-ink": {
+        "success-text": {
           "hex": "#12610b",
           "oklch": [
             0.43,
@@ -1037,7 +1037,7 @@
             142
           ]
         },
-        "success-pane": {
+        "success-container": {
           "hex": "#d9f4d5",
           "oklch": [
             0.94,
@@ -1053,7 +1053,7 @@
             142
           ]
         },
-        "success-on-pane": {
+        "success-on-container": {
           "hex": "#094505",
           "oklch": [
             0.34,
@@ -1077,7 +1077,7 @@
             228
           ]
         },
-        "info-ink": {
+        "info-text": {
           "hex": "#0d5872",
           "oklch": [
             0.43,
@@ -1085,7 +1085,7 @@
             228
           ]
         },
-        "info-pane": {
+        "info-container": {
           "hex": "#d4f0fe",
           "oklch": [
             0.94,
@@ -1101,7 +1101,7 @@
             228
           ]
         },
-        "info-on-pane": {
+        "info-on-container": {
           "hex": "#063e51",
           "oklch": [
             0.34,
@@ -1334,7 +1334,7 @@
             345
           ]
         },
-        "lead-soft": {
+        "border-subtle": {
           "hex": "#362d32",
           "oklch": [
             0.31,
@@ -1342,7 +1342,7 @@
             345
           ]
         },
-        "lead": {
+        "border": {
           "hex": "#4a4046",
           "oklch": [
             0.385,
@@ -1350,7 +1350,7 @@
             345
           ]
         },
-        "lead-strong": {
+        "border-strong": {
           "hex": "#70656b",
           "oklch": [
             0.52,
@@ -1358,7 +1358,7 @@
             345
           ]
         },
-        "lead-came": {
+        "border-came": {
           "hex": "#060204",
           "oklch": [
             0.1,
@@ -1409,7 +1409,7 @@
             24
           ]
         },
-        "glass-ruby-ink": {
+        "glass-ruby-text": {
           "hex": "#fdcbc7",
           "oklch": [
             0.885,
@@ -1417,7 +1417,7 @@
             24
           ]
         },
-        "glass-ruby-pane": {
+        "glass-ruby-container": {
           "hex": "#6c0812",
           "oklch": [
             0.34,
@@ -1433,7 +1433,7 @@
             24
           ]
         },
-        "glass-ruby-on-pane": {
+        "glass-ruby-on-container": {
           "hex": "#fee4e2",
           "oklch": [
             0.94,
@@ -1457,7 +1457,7 @@
             47
           ]
         },
-        "glass-ember-ink": {
+        "glass-ember-text": {
           "hex": "#fdcdb7",
           "oklch": [
             0.885,
@@ -1465,7 +1465,7 @@
             47
           ]
         },
-        "glass-ember-pane": {
+        "glass-ember-container": {
           "hex": "#5c2604",
           "oklch": [
             0.34,
@@ -1481,7 +1481,7 @@
             47
           ]
         },
-        "glass-ember-on-pane": {
+        "glass-ember-on-container": {
           "hex": "#fee5da",
           "oklch": [
             0.94,
@@ -1505,7 +1505,7 @@
             70
           ]
         },
-        "glass-amber-ink": {
+        "glass-amber-text": {
           "hex": "#fdd09e",
           "oklch": [
             0.885,
@@ -1513,7 +1513,7 @@
             70
           ]
         },
-        "glass-amber-pane": {
+        "glass-amber-container": {
           "hex": "#512f04",
           "oklch": [
             0.34,
@@ -1529,7 +1529,7 @@
             62
           ]
         },
-        "glass-amber-on-pane": {
+        "glass-amber-on-container": {
           "hex": "#fee7ce",
           "oklch": [
             0.94,
@@ -1553,7 +1553,7 @@
             93
           ]
         },
-        "glass-gilt-ink": {
+        "glass-gilt-text": {
           "hex": "#ecd89a",
           "oklch": [
             0.885,
@@ -1561,7 +1561,7 @@
             93
           ]
         },
-        "glass-gilt-pane": {
+        "glass-gilt-container": {
           "hex": "#493404",
           "oklch": [
             0.34,
@@ -1577,7 +1577,7 @@
             77
           ]
         },
-        "glass-gilt-on-pane": {
+        "glass-gilt-on-container": {
           "hex": "#f6ebc8",
           "oklch": [
             0.94,
@@ -1601,7 +1601,7 @@
             142
           ]
         },
-        "glass-verdure-ink": {
+        "glass-verdure-text": {
           "hex": "#b8e9b3",
           "oklch": [
             0.885,
@@ -1609,7 +1609,7 @@
             142
           ]
         },
-        "glass-verdure-pane": {
+        "glass-verdure-container": {
           "hex": "#094505",
           "oklch": [
             0.34,
@@ -1625,7 +1625,7 @@
             142
           ]
         },
-        "glass-verdure-on-pane": {
+        "glass-verdure-on-container": {
           "hex": "#d9f4d5",
           "oklch": [
             0.94,
@@ -1649,7 +1649,7 @@
             172
           ]
         },
-        "glass-viridian-ink": {
+        "glass-viridian-text": {
           "hex": "#ace8d4",
           "oklch": [
             0.885,
@@ -1657,7 +1657,7 @@
             172
           ]
         },
-        "glass-viridian-pane": {
+        "glass-viridian-container": {
           "hex": "#064234",
           "oklch": [
             0.34,
@@ -1673,7 +1673,7 @@
             172
           ]
         },
-        "glass-viridian-on-pane": {
+        "glass-viridian-on-container": {
           "hex": "#d2f4e8",
           "oklch": [
             0.94,
@@ -1697,7 +1697,7 @@
             228
           ]
         },
-        "glass-azure-ink": {
+        "glass-azure-text": {
           "hex": "#aae3fd",
           "oklch": [
             0.885,
@@ -1705,7 +1705,7 @@
             228
           ]
         },
-        "glass-azure-pane": {
+        "glass-azure-container": {
           "hex": "#063e51",
           "oklch": [
             0.34,
@@ -1721,7 +1721,7 @@
             228
           ]
         },
-        "glass-azure-on-pane": {
+        "glass-azure-on-container": {
           "hex": "#d4f0fe",
           "oklch": [
             0.94,
@@ -1745,7 +1745,7 @@
             259
           ]
         },
-        "glass-cobalt-ink": {
+        "glass-cobalt-text": {
           "hex": "#c5dbfd",
           "oklch": [
             0.885,
@@ -1753,7 +1753,7 @@
             259
           ]
         },
-        "glass-cobalt-pane": {
+        "glass-cobalt-container": {
           "hex": "#043377",
           "oklch": [
             0.34,
@@ -1769,7 +1769,7 @@
             259
           ]
         },
-        "glass-cobalt-on-pane": {
+        "glass-cobalt-on-container": {
           "hex": "#e1ecfe",
           "oklch": [
             0.94,
@@ -1793,7 +1793,7 @@
             281
           ]
         },
-        "glass-indigo-ink": {
+        "glass-indigo-text": {
           "hex": "#d2d6fd",
           "oklch": [
             0.885,
@@ -1801,7 +1801,7 @@
             281
           ]
         },
-        "glass-indigo-pane": {
+        "glass-indigo-container": {
           "hex": "#30267d",
           "oklch": [
             0.34,
@@ -1817,7 +1817,7 @@
             281
           ]
         },
-        "glass-indigo-on-pane": {
+        "glass-indigo-on-container": {
           "hex": "#e7eafe",
           "oklch": [
             0.94,
@@ -1841,7 +1841,7 @@
             306
           ]
         },
-        "glass-amethyst-ink": {
+        "glass-amethyst-text": {
           "hex": "#e4cefd",
           "oklch": [
             0.885,
@@ -1849,7 +1849,7 @@
             306
           ]
         },
-        "glass-amethyst-pane": {
+        "glass-amethyst-container": {
           "hex": "#4a1a6f",
           "oklch": [
             0.34,
@@ -1865,7 +1865,7 @@
             306
           ]
         },
-        "glass-amethyst-on-pane": {
+        "glass-amethyst-on-container": {
           "hex": "#f1e6fe",
           "oklch": [
             0.94,
@@ -1889,7 +1889,7 @@
             342
           ]
         },
-        "glass-murrey-ink": {
+        "glass-murrey-text": {
           "hex": "#fdc6e7",
           "oklch": [
             0.885,
@@ -1897,7 +1897,7 @@
             342
           ]
         },
-        "glass-murrey-pane": {
+        "glass-murrey-container": {
           "hex": "#610d4b",
           "oklch": [
             0.34,
@@ -1913,7 +1913,7 @@
             342
           ]
         },
-        "glass-murrey-on-pane": {
+        "glass-murrey-on-container": {
           "hex": "#fee2f2",
           "oklch": [
             0.94,
@@ -1937,7 +1937,7 @@
             3
           ]
         },
-        "glass-rose-ink": {
+        "glass-rose-text": {
           "hex": "#fdc9d5",
           "oklch": [
             0.885,
@@ -1945,7 +1945,7 @@
             3
           ]
         },
-        "glass-rose-pane": {
+        "glass-rose-container": {
           "hex": "#631632",
           "oklch": [
             0.34,
@@ -1961,7 +1961,7 @@
             3
           ]
         },
-        "glass-rose-on-pane": {
+        "glass-rose-on-container": {
           "hex": "#fee3e9",
           "oklch": [
             0.94,
@@ -1985,7 +1985,7 @@
             47
           ]
         },
-        "accent-ink": {
+        "accent-text": {
           "hex": "#fdcdb7",
           "oklch": [
             0.885,
@@ -1993,7 +1993,7 @@
             47
           ]
         },
-        "accent-pane": {
+        "accent-container": {
           "hex": "#5c2604",
           "oklch": [
             0.34,
@@ -2009,7 +2009,7 @@
             47
           ]
         },
-        "accent-on-pane": {
+        "accent-on-container": {
           "hex": "#fee5da",
           "oklch": [
             0.94,
@@ -2161,7 +2161,7 @@
             24
           ]
         },
-        "danger-ink": {
+        "danger-text": {
           "hex": "#fdcbc7",
           "oklch": [
             0.885,
@@ -2169,7 +2169,7 @@
             24
           ]
         },
-        "danger-pane": {
+        "danger-container": {
           "hex": "#6c0812",
           "oklch": [
             0.34,
@@ -2185,7 +2185,7 @@
             24
           ]
         },
-        "danger-on-pane": {
+        "danger-on-container": {
           "hex": "#fee4e2",
           "oklch": [
             0.94,
@@ -2209,7 +2209,7 @@
             70
           ]
         },
-        "warning-ink": {
+        "warning-text": {
           "hex": "#fdd09e",
           "oklch": [
             0.885,
@@ -2217,7 +2217,7 @@
             70
           ]
         },
-        "warning-pane": {
+        "warning-container": {
           "hex": "#512f04",
           "oklch": [
             0.34,
@@ -2233,7 +2233,7 @@
             62
           ]
         },
-        "warning-on-pane": {
+        "warning-on-container": {
           "hex": "#fee7ce",
           "oklch": [
             0.94,
@@ -2257,7 +2257,7 @@
             142
           ]
         },
-        "success-ink": {
+        "success-text": {
           "hex": "#b8e9b3",
           "oklch": [
             0.885,
@@ -2265,7 +2265,7 @@
             142
           ]
         },
-        "success-pane": {
+        "success-container": {
           "hex": "#094505",
           "oklch": [
             0.34,
@@ -2281,7 +2281,7 @@
             142
           ]
         },
-        "success-on-pane": {
+        "success-on-container": {
           "hex": "#d9f4d5",
           "oklch": [
             0.94,
@@ -2305,7 +2305,7 @@
             228
           ]
         },
-        "info-ink": {
+        "info-text": {
           "hex": "#aae3fd",
           "oklch": [
             0.885,
@@ -2313,7 +2313,7 @@
             228
           ]
         },
-        "info-pane": {
+        "info-container": {
           "hex": "#063e51",
           "oklch": [
             0.34,
@@ -2329,7 +2329,7 @@
             228
           ]
         },
-        "info-on-pane": {
+        "info-on-container": {
           "hex": "#d4f0fe",
           "oklch": [
             0.94,
@@ -2562,7 +2562,7 @@
             265
           ]
         },
-        "lead-soft": {
+        "border-subtle": {
           "hex": "#262a32",
           "oklch": [
             0.285,
@@ -2570,7 +2570,7 @@
             265
           ]
         },
-        "lead": {
+        "border": {
           "hex": "#393d46",
           "oklch": [
             0.36,
@@ -2578,7 +2578,7 @@
             265
           ]
         },
-        "lead-strong": {
+        "border-strong": {
           "hex": "#5f636c",
           "oklch": [
             0.5,
@@ -2586,7 +2586,7 @@
             265
           ]
         },
-        "lead-came": {
+        "border-came": {
           "hex": "#010204",
           "oklch": [
             0.08,
@@ -2637,7 +2637,7 @@
             24
           ]
         },
-        "glass-ruby-ink": {
+        "glass-ruby-text": {
           "hex": "#fdcbc7",
           "oklch": [
             0.885,
@@ -2645,7 +2645,7 @@
             24
           ]
         },
-        "glass-ruby-pane": {
+        "glass-ruby-container": {
           "hex": "#6c0812",
           "oklch": [
             0.34,
@@ -2661,7 +2661,7 @@
             24
           ]
         },
-        "glass-ruby-on-pane": {
+        "glass-ruby-on-container": {
           "hex": "#fee4e2",
           "oklch": [
             0.94,
@@ -2685,7 +2685,7 @@
             47
           ]
         },
-        "glass-ember-ink": {
+        "glass-ember-text": {
           "hex": "#fdcdb7",
           "oklch": [
             0.885,
@@ -2693,7 +2693,7 @@
             47
           ]
         },
-        "glass-ember-pane": {
+        "glass-ember-container": {
           "hex": "#5c2604",
           "oklch": [
             0.34,
@@ -2709,7 +2709,7 @@
             47
           ]
         },
-        "glass-ember-on-pane": {
+        "glass-ember-on-container": {
           "hex": "#fee5da",
           "oklch": [
             0.94,
@@ -2733,7 +2733,7 @@
             70
           ]
         },
-        "glass-amber-ink": {
+        "glass-amber-text": {
           "hex": "#fdd09e",
           "oklch": [
             0.885,
@@ -2741,7 +2741,7 @@
             70
           ]
         },
-        "glass-amber-pane": {
+        "glass-amber-container": {
           "hex": "#512f04",
           "oklch": [
             0.34,
@@ -2757,7 +2757,7 @@
             62
           ]
         },
-        "glass-amber-on-pane": {
+        "glass-amber-on-container": {
           "hex": "#fee7ce",
           "oklch": [
             0.94,
@@ -2781,7 +2781,7 @@
             93
           ]
         },
-        "glass-gilt-ink": {
+        "glass-gilt-text": {
           "hex": "#ecd89a",
           "oklch": [
             0.885,
@@ -2789,7 +2789,7 @@
             93
           ]
         },
-        "glass-gilt-pane": {
+        "glass-gilt-container": {
           "hex": "#493404",
           "oklch": [
             0.34,
@@ -2805,7 +2805,7 @@
             77
           ]
         },
-        "glass-gilt-on-pane": {
+        "glass-gilt-on-container": {
           "hex": "#f6ebc8",
           "oklch": [
             0.94,
@@ -2829,7 +2829,7 @@
             142
           ]
         },
-        "glass-verdure-ink": {
+        "glass-verdure-text": {
           "hex": "#b8e9b3",
           "oklch": [
             0.885,
@@ -2837,7 +2837,7 @@
             142
           ]
         },
-        "glass-verdure-pane": {
+        "glass-verdure-container": {
           "hex": "#094505",
           "oklch": [
             0.34,
@@ -2853,7 +2853,7 @@
             142
           ]
         },
-        "glass-verdure-on-pane": {
+        "glass-verdure-on-container": {
           "hex": "#d9f4d5",
           "oklch": [
             0.94,
@@ -2877,7 +2877,7 @@
             172
           ]
         },
-        "glass-viridian-ink": {
+        "glass-viridian-text": {
           "hex": "#ace8d4",
           "oklch": [
             0.885,
@@ -2885,7 +2885,7 @@
             172
           ]
         },
-        "glass-viridian-pane": {
+        "glass-viridian-container": {
           "hex": "#064234",
           "oklch": [
             0.34,
@@ -2901,7 +2901,7 @@
             172
           ]
         },
-        "glass-viridian-on-pane": {
+        "glass-viridian-on-container": {
           "hex": "#d2f4e8",
           "oklch": [
             0.94,
@@ -2925,7 +2925,7 @@
             228
           ]
         },
-        "glass-azure-ink": {
+        "glass-azure-text": {
           "hex": "#aae3fd",
           "oklch": [
             0.885,
@@ -2933,7 +2933,7 @@
             228
           ]
         },
-        "glass-azure-pane": {
+        "glass-azure-container": {
           "hex": "#063e51",
           "oklch": [
             0.34,
@@ -2949,7 +2949,7 @@
             228
           ]
         },
-        "glass-azure-on-pane": {
+        "glass-azure-on-container": {
           "hex": "#d4f0fe",
           "oklch": [
             0.94,
@@ -2973,7 +2973,7 @@
             259
           ]
         },
-        "glass-cobalt-ink": {
+        "glass-cobalt-text": {
           "hex": "#c5dbfd",
           "oklch": [
             0.885,
@@ -2981,7 +2981,7 @@
             259
           ]
         },
-        "glass-cobalt-pane": {
+        "glass-cobalt-container": {
           "hex": "#043377",
           "oklch": [
             0.34,
@@ -2997,7 +2997,7 @@
             259
           ]
         },
-        "glass-cobalt-on-pane": {
+        "glass-cobalt-on-container": {
           "hex": "#e1ecfe",
           "oklch": [
             0.94,
@@ -3021,7 +3021,7 @@
             281
           ]
         },
-        "glass-indigo-ink": {
+        "glass-indigo-text": {
           "hex": "#d2d6fd",
           "oklch": [
             0.885,
@@ -3029,7 +3029,7 @@
             281
           ]
         },
-        "glass-indigo-pane": {
+        "glass-indigo-container": {
           "hex": "#30267d",
           "oklch": [
             0.34,
@@ -3045,7 +3045,7 @@
             281
           ]
         },
-        "glass-indigo-on-pane": {
+        "glass-indigo-on-container": {
           "hex": "#e7eafe",
           "oklch": [
             0.94,
@@ -3069,7 +3069,7 @@
             306
           ]
         },
-        "glass-amethyst-ink": {
+        "glass-amethyst-text": {
           "hex": "#e4cefd",
           "oklch": [
             0.885,
@@ -3077,7 +3077,7 @@
             306
           ]
         },
-        "glass-amethyst-pane": {
+        "glass-amethyst-container": {
           "hex": "#4a1a6f",
           "oklch": [
             0.34,
@@ -3093,7 +3093,7 @@
             306
           ]
         },
-        "glass-amethyst-on-pane": {
+        "glass-amethyst-on-container": {
           "hex": "#f1e6fe",
           "oklch": [
             0.94,
@@ -3117,7 +3117,7 @@
             342
           ]
         },
-        "glass-murrey-ink": {
+        "glass-murrey-text": {
           "hex": "#fdc6e7",
           "oklch": [
             0.885,
@@ -3125,7 +3125,7 @@
             342
           ]
         },
-        "glass-murrey-pane": {
+        "glass-murrey-container": {
           "hex": "#610d4b",
           "oklch": [
             0.34,
@@ -3141,7 +3141,7 @@
             342
           ]
         },
-        "glass-murrey-on-pane": {
+        "glass-murrey-on-container": {
           "hex": "#fee2f2",
           "oklch": [
             0.94,
@@ -3165,7 +3165,7 @@
             3
           ]
         },
-        "glass-rose-ink": {
+        "glass-rose-text": {
           "hex": "#fdc9d5",
           "oklch": [
             0.885,
@@ -3173,7 +3173,7 @@
             3
           ]
         },
-        "glass-rose-pane": {
+        "glass-rose-container": {
           "hex": "#631632",
           "oklch": [
             0.34,
@@ -3189,7 +3189,7 @@
             3
           ]
         },
-        "glass-rose-on-pane": {
+        "glass-rose-on-container": {
           "hex": "#fee3e9",
           "oklch": [
             0.94,
@@ -3213,7 +3213,7 @@
             259
           ]
         },
-        "accent-ink": {
+        "accent-text": {
           "hex": "#c5dbfd",
           "oklch": [
             0.885,
@@ -3221,7 +3221,7 @@
             259
           ]
         },
-        "accent-pane": {
+        "accent-container": {
           "hex": "#043377",
           "oklch": [
             0.34,
@@ -3237,7 +3237,7 @@
             259
           ]
         },
-        "accent-on-pane": {
+        "accent-on-container": {
           "hex": "#e1ecfe",
           "oklch": [
             0.94,
@@ -3389,7 +3389,7 @@
             24
           ]
         },
-        "danger-ink": {
+        "danger-text": {
           "hex": "#fdcbc7",
           "oklch": [
             0.885,
@@ -3397,7 +3397,7 @@
             24
           ]
         },
-        "danger-pane": {
+        "danger-container": {
           "hex": "#6c0812",
           "oklch": [
             0.34,
@@ -3413,7 +3413,7 @@
             24
           ]
         },
-        "danger-on-pane": {
+        "danger-on-container": {
           "hex": "#fee4e2",
           "oklch": [
             0.94,
@@ -3437,7 +3437,7 @@
             70
           ]
         },
-        "warning-ink": {
+        "warning-text": {
           "hex": "#fdd09e",
           "oklch": [
             0.885,
@@ -3445,7 +3445,7 @@
             70
           ]
         },
-        "warning-pane": {
+        "warning-container": {
           "hex": "#512f04",
           "oklch": [
             0.34,
@@ -3461,7 +3461,7 @@
             62
           ]
         },
-        "warning-on-pane": {
+        "warning-on-container": {
           "hex": "#fee7ce",
           "oklch": [
             0.94,
@@ -3485,7 +3485,7 @@
             142
           ]
         },
-        "success-ink": {
+        "success-text": {
           "hex": "#b8e9b3",
           "oklch": [
             0.885,
@@ -3493,7 +3493,7 @@
             142
           ]
         },
-        "success-pane": {
+        "success-container": {
           "hex": "#094505",
           "oklch": [
             0.34,
@@ -3509,7 +3509,7 @@
             142
           ]
         },
-        "success-on-pane": {
+        "success-on-container": {
           "hex": "#d9f4d5",
           "oklch": [
             0.94,
@@ -3533,7 +3533,7 @@
             228
           ]
         },
-        "info-ink": {
+        "info-text": {
           "hex": "#aae3fd",
           "oklch": [
             0.885,
@@ -3541,7 +3541,7 @@
             228
           ]
         },
-        "info-pane": {
+        "info-container": {
           "hex": "#063e51",
           "oklch": [
             0.34,
@@ -3557,7 +3557,7 @@
             228
           ]
         },
-        "info-on-pane": {
+        "info-on-container": {
           "hex": "#d4f0fe",
           "oklch": [
             0.94,
@@ -3790,7 +3790,7 @@
             285
           ]
         },
-        "lead-soft": {
+        "border-subtle": {
           "hex": "#1a1a22",
           "oklch": [
             0.22,
@@ -3798,7 +3798,7 @@
             285
           ]
         },
-        "lead": {
+        "border": {
           "hex": "#2d2d36",
           "oklch": [
             0.3,
@@ -3806,7 +3806,7 @@
             285
           ]
         },
-        "lead-strong": {
+        "border-strong": {
           "hex": "#54545e",
           "oklch": [
             0.45,
@@ -3814,7 +3814,7 @@
             285
           ]
         },
-        "lead-came": {
+        "border-came": {
           "hex": "#000001",
           "oklch": [
             0.04,
@@ -3865,7 +3865,7 @@
             24
           ]
         },
-        "glass-ruby-ink": {
+        "glass-ruby-text": {
           "hex": "#fca59f",
           "oklch": [
             0.805,
@@ -3873,7 +3873,7 @@
             24
           ]
         },
-        "glass-ruby-pane": {
+        "glass-ruby-container": {
           "hex": "#4c0309",
           "oklch": [
             0.265,
@@ -3889,7 +3889,7 @@
             24
           ]
         },
-        "glass-ruby-on-pane": {
+        "glass-ruby-on-container": {
           "hex": "#fdcbc7",
           "oklch": [
             0.885,
@@ -3913,7 +3913,7 @@
             47
           ]
         },
-        "glass-ember-ink": {
+        "glass-ember-text": {
           "hex": "#fca87f",
           "oklch": [
             0.805,
@@ -3921,7 +3921,7 @@
             47
           ]
         },
-        "glass-ember-pane": {
+        "glass-ember-container": {
           "hex": "#401801",
           "oklch": [
             0.265,
@@ -3937,7 +3937,7 @@
             47
           ]
         },
-        "glass-ember-on-pane": {
+        "glass-ember-on-container": {
           "hex": "#fdcdb7",
           "oklch": [
             0.885,
@@ -3961,7 +3961,7 @@
             70
           ]
         },
-        "glass-amber-ink": {
+        "glass-amber-text": {
           "hex": "#f6af57",
           "oklch": [
             0.805,
@@ -3969,7 +3969,7 @@
             70
           ]
         },
-        "glass-amber-pane": {
+        "glass-amber-container": {
           "hex": "#391e01",
           "oklch": [
             0.265,
@@ -3985,7 +3985,7 @@
             62
           ]
         },
-        "glass-amber-on-pane": {
+        "glass-amber-on-container": {
           "hex": "#fdd09e",
           "oklch": [
             0.885,
@@ -4009,7 +4009,7 @@
             93
           ]
         },
-        "glass-gilt-ink": {
+        "glass-gilt-text": {
           "hex": "#dbbd58",
           "oklch": [
             0.805,
@@ -4017,7 +4017,7 @@
             93
           ]
         },
-        "glass-gilt-pane": {
+        "glass-gilt-container": {
           "hex": "#332201",
           "oklch": [
             0.265,
@@ -4033,7 +4033,7 @@
             77
           ]
         },
-        "glass-gilt-on-pane": {
+        "glass-gilt-on-container": {
           "hex": "#ecd89a",
           "oklch": [
             0.885,
@@ -4057,7 +4057,7 @@
             142
           ]
         },
-        "glass-verdure-ink": {
+        "glass-verdure-text": {
           "hex": "#8cd584",
           "oklch": [
             0.805,
@@ -4065,7 +4065,7 @@
             142
           ]
         },
-        "glass-verdure-pane": {
+        "glass-verdure-container": {
           "hex": "#032f02",
           "oklch": [
             0.265,
@@ -4081,7 +4081,7 @@
             142
           ]
         },
-        "glass-verdure-on-pane": {
+        "glass-verdure-on-container": {
           "hex": "#b8e9b3",
           "oklch": [
             0.885,
@@ -4105,7 +4105,7 @@
             172
           ]
         },
-        "glass-viridian-ink": {
+        "glass-viridian-text": {
           "hex": "#74d5b8",
           "oklch": [
             0.805,
@@ -4113,7 +4113,7 @@
             172
           ]
         },
-        "glass-viridian-pane": {
+        "glass-viridian-container": {
           "hex": "#022d22",
           "oklch": [
             0.265,
@@ -4129,7 +4129,7 @@
             172
           ]
         },
-        "glass-viridian-on-pane": {
+        "glass-viridian-on-container": {
           "hex": "#ace8d4",
           "oklch": [
             0.885,
@@ -4153,7 +4153,7 @@
             228
           ]
         },
-        "glass-azure-ink": {
+        "glass-azure-text": {
           "hex": "#6bcdf7",
           "oklch": [
             0.805,
@@ -4161,7 +4161,7 @@
             228
           ]
         },
-        "glass-azure-pane": {
+        "glass-azure-container": {
           "hex": "#022a38",
           "oklch": [
             0.265,
@@ -4177,7 +4177,7 @@
             228
           ]
         },
-        "glass-azure-on-pane": {
+        "glass-azure-on-container": {
           "hex": "#aae3fd",
           "oklch": [
             0.885,
@@ -4201,7 +4201,7 @@
             259
           ]
         },
-        "glass-cobalt-ink": {
+        "glass-cobalt-text": {
           "hex": "#9bc1fb",
           "oklch": [
             0.805,
@@ -4209,7 +4209,7 @@
             259
           ]
         },
-        "glass-cobalt-pane": {
+        "glass-cobalt-container": {
           "hex": "#012254",
           "oklch": [
             0.265,
@@ -4225,7 +4225,7 @@
             259
           ]
         },
-        "glass-cobalt-on-pane": {
+        "glass-cobalt-on-container": {
           "hex": "#c5dbfd",
           "oklch": [
             0.885,
@@ -4249,7 +4249,7 @@
             281
           ]
         },
-        "glass-indigo-ink": {
+        "glass-indigo-text": {
           "hex": "#b4b9fb",
           "oklch": [
             0.805,
@@ -4257,7 +4257,7 @@
             281
           ]
         },
-        "glass-indigo-pane": {
+        "glass-indigo-container": {
           "hex": "#1f1858",
           "oklch": [
             0.265,
@@ -4273,7 +4273,7 @@
             281
           ]
         },
-        "glass-indigo-on-pane": {
+        "glass-indigo-on-container": {
           "hex": "#d2d6fd",
           "oklch": [
             0.885,
@@ -4297,7 +4297,7 @@
             306
           ]
         },
-        "glass-amethyst-ink": {
+        "glass-amethyst-text": {
           "hex": "#d2abfb",
           "oklch": [
             0.805,
@@ -4305,7 +4305,7 @@
             306
           ]
         },
-        "glass-amethyst-pane": {
+        "glass-amethyst-container": {
           "hex": "#330f4e",
           "oklch": [
             0.265,
@@ -4321,7 +4321,7 @@
             306
           ]
         },
-        "glass-amethyst-on-pane": {
+        "glass-amethyst-on-container": {
           "hex": "#e4cefd",
           "oklch": [
             0.885,
@@ -4345,7 +4345,7 @@
             342
           ]
         },
-        "glass-murrey-ink": {
+        "glass-murrey-text": {
           "hex": "#fc9ad8",
           "oklch": [
             0.805,
@@ -4353,7 +4353,7 @@
             342
           ]
         },
-        "glass-murrey-pane": {
+        "glass-murrey-container": {
           "hex": "#440633",
           "oklch": [
             0.265,
@@ -4369,7 +4369,7 @@
             342
           ]
         },
-        "glass-murrey-on-pane": {
+        "glass-murrey-on-container": {
           "hex": "#fdc6e7",
           "oklch": [
             0.885,
@@ -4393,7 +4393,7 @@
             3
           ]
         },
-        "glass-rose-ink": {
+        "glass-rose-text": {
           "hex": "#fca1b8",
           "oklch": [
             0.805,
@@ -4401,7 +4401,7 @@
             3
           ]
         },
-        "glass-rose-pane": {
+        "glass-rose-container": {
           "hex": "#450c21",
           "oklch": [
             0.265,
@@ -4417,7 +4417,7 @@
             3
           ]
         },
-        "glass-rose-on-pane": {
+        "glass-rose-on-container": {
           "hex": "#fdc9d5",
           "oklch": [
             0.885,
@@ -4441,7 +4441,7 @@
             172
           ]
         },
-        "accent-ink": {
+        "accent-text": {
           "hex": "#74d5b8",
           "oklch": [
             0.805,
@@ -4449,7 +4449,7 @@
             172
           ]
         },
-        "accent-pane": {
+        "accent-container": {
           "hex": "#022d22",
           "oklch": [
             0.265,
@@ -4465,7 +4465,7 @@
             172
           ]
         },
-        "accent-on-pane": {
+        "accent-on-container": {
           "hex": "#ace8d4",
           "oklch": [
             0.885,
@@ -4617,7 +4617,7 @@
             24
           ]
         },
-        "danger-ink": {
+        "danger-text": {
           "hex": "#fca59f",
           "oklch": [
             0.805,
@@ -4625,7 +4625,7 @@
             24
           ]
         },
-        "danger-pane": {
+        "danger-container": {
           "hex": "#4c0309",
           "oklch": [
             0.265,
@@ -4641,7 +4641,7 @@
             24
           ]
         },
-        "danger-on-pane": {
+        "danger-on-container": {
           "hex": "#fdcbc7",
           "oklch": [
             0.885,
@@ -4665,7 +4665,7 @@
             70
           ]
         },
-        "warning-ink": {
+        "warning-text": {
           "hex": "#f6af57",
           "oklch": [
             0.805,
@@ -4673,7 +4673,7 @@
             70
           ]
         },
-        "warning-pane": {
+        "warning-container": {
           "hex": "#391e01",
           "oklch": [
             0.265,
@@ -4689,7 +4689,7 @@
             62
           ]
         },
-        "warning-on-pane": {
+        "warning-on-container": {
           "hex": "#fdd09e",
           "oklch": [
             0.885,
@@ -4713,7 +4713,7 @@
             142
           ]
         },
-        "success-ink": {
+        "success-text": {
           "hex": "#8cd584",
           "oklch": [
             0.805,
@@ -4721,7 +4721,7 @@
             142
           ]
         },
-        "success-pane": {
+        "success-container": {
           "hex": "#032f02",
           "oklch": [
             0.265,
@@ -4737,7 +4737,7 @@
             142
           ]
         },
-        "success-on-pane": {
+        "success-on-container": {
           "hex": "#b8e9b3",
           "oklch": [
             0.885,
@@ -4761,7 +4761,7 @@
             228
           ]
         },
-        "info-ink": {
+        "info-text": {
           "hex": "#6bcdf7",
           "oklch": [
             0.805,
@@ -4769,7 +4769,7 @@
             228
           ]
         },
-        "info-pane": {
+        "info-container": {
           "hex": "#022a38",
           "oklch": [
             0.265,
@@ -4785,7 +4785,7 @@
             228
           ]
         },
-        "info-on-pane": {
+        "info-on-container": {
           "hex": "#aae3fd",
           "oklch": [
             0.885,
@@ -5187,7 +5187,7 @@
     "mono": {
       "name": "Mono",
       "source": "one pigment",
-      "note": "Pane, glass and lume of the current accent. The default."
+      "note": "Container, glass and lume of the current accent. The default."
     },
     "harmonic": {
       "name": "Harmonic",

@@ -12,15 +12,40 @@ const group = <V>(type: string, entries: Record<string, V>, wrap: (value: V) => 
 });
 
 // A 4px grid. The key is the multiplier, so `space.4` is 16px.
-const space = group(
-  'dimension',
-  { 0: 0, px: 0.0625, half: 0.125, 1: 0.25, '1-5': 0.375, 2: 0.5, '2-5': 0.625, 3: 0.75, 4: 1, 5: 1.25, 6: 1.5, 8: 2, 10: 2.5, 12: 3, 16: 4, 20: 5, 24: 6, 32: 8 },
-  rem,
-);
+const space = {
+  $type: 'dimension',
+  0: { $value: rem(0) },
+  px: { $value: px(1) },
+  ...Object.fromEntries(
+    Object.entries({
+      '0-5': 0.125,
+      1: 0.25,
+      '1-5': 0.375,
+      2: 0.5,
+      '2-5': 0.625,
+      3: 0.75,
+      4: 1,
+      5: 1.25,
+      6: 1.5,
+      8: 2,
+      10: 2.5,
+      12: 3,
+      16: 4,
+      20: 5,
+      24: 6,
+      32: 8,
+    }).map(([key, value]) => [key, { $value: rem(value) }]),
+  ),
+};
 
 const size = {
-  control: group('dimension', { sm: 2, md: 2.5, lg: 3 }, rem),
-  icon: group('dimension', { sm: 1, md: 1.25, lg: 1.5 }, rem),
+  control: group('dimension', { xs: 1.5, sm: 2, md: 2.5, lg: 3 }, rem),
+  icon: group('dimension', { xs: 0.75, sm: 1, md: 1.25, lg: 1.5 }, rem),
+  target: {
+    $type: 'dimension',
+    $description: 'Minimum interactive touch target size.',
+    min: { $value: rem(2.75) },
+  },
   measure: { $type: 'dimension', $description: 'Maximum line length for running text.', $value: rem(42) },
 };
 
@@ -28,14 +53,17 @@ const breakpoint = group('dimension', { sm: 40, md: 48, lg: 64, xl: 80, '2xl': 9
 
 // Cut stone: radii stay small, and arches use the shape tokens. `full` (9999px) is the exception:
 // a pill or circle for small controls such as switches, chips and progress tracks.
-const radius = group('dimension', { none: 0, xs: 0.125, sm: 0.25, md: 0.5, lg: 0.75, xl: 1.25, full: 624.9375 }, rem);
+const radius = {
+  ...group('dimension', { none: 0, xs: 0.125, sm: 0.25, md: 0.5, lg: 0.75, xl: 1.25 }, rem),
+  full: { $value: px(9999) },
+};
 
 const border = {
   width: {
     $type: 'dimension',
-    hairline: { $value: px(1) },
-    came: { $value: px(2), $description: 'The lead line between two panes.' },
-    heavy: { $value: px(3) },
+    sm: { $value: px(1) },
+    md: { $value: px(2), $description: 'The lead line between two panes.' },
+    lg: { $value: px(3) },
   },
 };
 
@@ -150,7 +178,8 @@ const focus = {
 const z = group('number', { base: 0, raised: 10, sticky: 100, overlay: 200, modal: 300, toast: 400, tooltip: 500 });
 
 export const FOUNDATION_FILES = {
-  'foundation/space.tokens.json': { space, size },
+  'foundation/space.tokens.json': { space },
+  'foundation/size.tokens.json': { size },
   'foundation/layout.tokens.json': { breakpoint, z },
   'foundation/shape.tokens.json': { radius, border },
   'foundation/typography.tokens.json': { font, type },

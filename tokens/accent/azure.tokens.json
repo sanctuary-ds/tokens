@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.azure.lume}"
     },
-    "ink": {
-      "$value": "{glass.azure.ink}"
+    "text": {
+      "$value": "{glass.azure.text}"
     },
-    "pane": {
-      "$value": "{glass.azure.pane}"
+    "container": {
+      "$value": "{glass.azure.container}"
     },
     "on": {
       "$value": "{glass.azure.on}"
     },
-    "on-pane": {
-      "$value": "{glass.azure.on-pane}"
+    "on-container": {
+      "$value": "{glass.azure.on-container}"
     }
   }
 }

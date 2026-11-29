@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.murrey.lume}"
     },
-    "ink": {
-      "$value": "{glass.murrey.ink}"
+    "text": {
+      "$value": "{glass.murrey.text}"
     },
-    "pane": {
-      "$value": "{glass.murrey.pane}"
+    "container": {
+      "$value": "{glass.murrey.container}"
     },
     "on": {
       "$value": "{glass.murrey.on}"
     },
-    "on-pane": {
-      "$value": "{glass.murrey.on-pane}"
+    "on-container": {
+      "$value": "{glass.murrey.on-container}"
     }
   }
 }

@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.cobalt.lume}"
     },
-    "ink": {
-      "$value": "{glass.cobalt.ink}"
+    "text": {
+      "$value": "{glass.cobalt.text}"
     },
-    "pane": {
-      "$value": "{glass.cobalt.pane}"
+    "container": {
+      "$value": "{glass.cobalt.container}"
     },
     "on": {
       "$value": "{glass.cobalt.on}"
     },
-    "on-pane": {
-      "$value": "{glass.cobalt.on-pane}"
+    "on-container": {
+      "$value": "{glass.cobalt.on-container}"
     }
   }
 }

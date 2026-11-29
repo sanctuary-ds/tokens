@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.verdure.lume}"
     },
-    "ink": {
-      "$value": "{glass.verdure.ink}"
+    "text": {
+      "$value": "{glass.verdure.text}"
     },
-    "pane": {
-      "$value": "{glass.verdure.pane}"
+    "container": {
+      "$value": "{glass.verdure.container}"
     },
     "on": {
       "$value": "{glass.verdure.on}"
     },
-    "on-pane": {
-      "$value": "{glass.verdure.on-pane}"
+    "on-container": {
+      "$value": "{glass.verdure.on-container}"
     }
   }
 }

@@ -76,16 +76,16 @@ test('text and accent roles meet WCAG AA against the surfaces of every flavor', 
       for (const text of ['text', 'text.muted', 'text.subtle']) pass(text, surface);
     }
     // Every pairing the site's glass roles promise (/docs/foundations/color, /docs/accessibility).
-    // Lume is light, not text, so it has no text guarantee; on sunken stone, accent text uses ink.
+    // Lume is light, not text, so it has no text guarantee; on sunken stone, accent text uses text.
     for (const id of pigmentIds) {
       const glass = `glass.${id}`;
       for (const surface of surfaces) {
         if (surface !== 'surface.sunken') pass(glass, surface);
-        pass(`${glass}.ink`, surface);
+        pass(`${glass}.text`, surface);
       }
-      pass(`${glass}.ink`, `${glass}.pane`);
+      pass(`${glass}.text`, `${glass}.container`);
       pass(`${glass}.on`, glass);
-      pass(`${glass}.on-pane`, `${glass}.pane`);
+      pass(`${glass}.on-container`, `${glass}.container`);
     }
   }
 });
@@ -133,8 +133,8 @@ function compositeSrgbHex(fgHex: string, alpha: number, bgHex: string): string {
 test('all glazing modes meet WCAG AA (>= 4.5:1) across all flavors, pigments, and standard surfaces', () => {
   const css = emitCss(palette, tokens);
   assert.doesNotMatch(css, /color-mix\(in oklch/);
-  assert.match(css, /--san-glaze-bg-hover: color-mix\(in oklab, var\(--san-accent\), light-dark\(var\(--san-accent-ink\), var\(--san-accent-lume\)\) 55%\);/);
-  assert.match(css, /--san-glaze-fg: var\(--san-accent-on-pane\);/);
+  assert.match(css, /--san-glaze-bg-hover: color-mix\(in oklab, var\(--san-accent\), light-dark\(var\(--san-accent-text\), var\(--san-accent-lume\)\) 55%\);/);
+  assert.match(css, /--san-glaze-fg: var\(--san-accent-on-container\);/);
 
   const surfaces = ['surface', 'surface.sunken', 'surface.raised-1', 'surface.raised-2', 'surface.raised-3', 'surface.raised-4'];
   for (const flavor of flavorIds) {
@@ -146,20 +146,20 @@ test('all glazing modes meet WCAG AA (>= 4.5:1) across all flavors, pigments, an
         const glass = `glass.${id}`;
         const rootHex = hex(glass);
         const onHex = hex(`${glass}.on`);
-        const onPaneHex = hex(`${glass}.on-pane`);
+        const onContainerHex = hex(`${glass}.on-container`);
 
         const potMetalBase = contrast(onHex, rootHex);
         assert.ok(potMetalBase >= 4.5, `${flavor} pot-metal base ${id}: ${potMetalBase.toFixed(2)}`);
-        const hoverMixTarget = hex(scheme === 'light' ? `${glass}.ink` : `${glass}.lume`);
+        const hoverMixTarget = hex(scheme === 'light' ? `${glass}.text` : `${glass}.lume`);
         const potMetalHoverBg = mixOklabHex(rootHex, hoverMixTarget, 0.55);
         const potMetalHover = contrast(onHex, potMetalHoverBg);
         assert.ok(potMetalHover >= 4.5, `${flavor} pot-metal hover ${id}: ${potMetalHover.toFixed(2)}`);
 
         const flashedBaseBg = compositeSrgbHex(rootHex, 0.2, surfaceHex);
-        const flashedBase = contrast(onPaneHex, flashedBaseBg);
+        const flashedBase = contrast(onContainerHex, flashedBaseBg);
         assert.ok(flashedBase >= 4.5, `${flavor} flashed base ${id} on ${surface}: ${flashedBase.toFixed(2)}`);
         const flashedHoverBg = compositeSrgbHex(rootHex, 0.32, surfaceHex);
-        const flashedHover = contrast(onPaneHex, flashedHoverBg);
+        const flashedHover = contrast(onContainerHex, flashedHoverBg);
         assert.ok(flashedHover >= 4.5, `${flavor} flashed hover ${id} on ${surface}: ${flashedHover.toFixed(2)}`);
       }
     }
@@ -289,7 +289,7 @@ test('each flavor in the palette data holds every color the stylesheet declares 
     assert.equal(Object.keys(colors).length, declared.length, flavor);
   }
   assert.equal(data.flavors.compline.colors.danger.hex, data.flavors.compline.colors['glass-ruby'].hex);
-  assert.ok('danger-on-pane' in data.flavors.compline.colors);
+  assert.ok('danger-on-container' in data.flavors.compline.colors);
   assert.ok('syntax-keyword' in data.flavors.compline.colors);
 });
 
@@ -357,7 +357,8 @@ test('each foundation file holds the groups of one concern', () => {
       .map(([file, tree]) => [file, Object.keys(tree).filter((key) => !key.startsWith('$'))]),
   );
   assert.deepEqual(groups, {
-    'foundation/space.tokens.json': ['space', 'size'],
+    'foundation/space.tokens.json': ['space'],
+    'foundation/size.tokens.json': ['size'],
     'foundation/layout.tokens.json': ['breakpoint', 'z'],
     'foundation/shape.tokens.json': ['radius', 'border'],
     'foundation/typography.tokens.json': ['font', 'type'],
@@ -494,11 +495,11 @@ test('status glaze and cast tokens are pre-derived in ANY_SCOPE and every glazin
     }
     const potMetal = blockOf('[data-san-glazing="pot-metal"]');
     assert.ok(
-      potMetal.includes(`--san-${status}-glaze-bg-hover: color-mix(in oklab, var(--san-${status}), light-dark(var(--san-${status}-ink), var(--san-${status}-lume)) 55%);`),
+      potMetal.includes(`--san-${status}-glaze-bg-hover: color-mix(in oklab, var(--san-${status}), light-dark(var(--san-${status}-text), var(--san-${status}-lume)) 55%);`),
       `pot-metal ${status} bg-hover`,
     );
     const flashed = blockOf('[data-san-glazing="flashed"]');
-    assert.ok(flashed.includes(`--san-${status}-glaze-fg: var(--san-${status}-on-pane);`), `flashed ${status} fg`);
+    assert.ok(flashed.includes(`--san-${status}-glaze-fg: var(--san-${status}-on-container);`), `flashed ${status} fg`);
     assert.ok(flashed.includes(`--san-${status}-glaze-glow: var(--san-${status}-cast-sm);`), `flashed ${status} glow`);
   }
 });
@@ -524,11 +525,11 @@ test('disabled surface/border and selection tokens are emitted in ANY_SCOPE and 
     'missing --san-surface-disabled in ANY_SCOPE',
   );
   assert.ok(
-    anyScope.includes('--san-border-disabled: color-mix(in oklab, var(--san-lead-strong) calc(var(--san-opacity-disabled-content) * 100%), transparent);'),
+    anyScope.includes('--san-border-disabled: color-mix(in oklab, var(--san-border-strong) calc(var(--san-opacity-disabled-content) * 100%), transparent);'),
     'missing --san-border-disabled in ANY_SCOPE',
   );
-  assert.ok(anyScope.includes('--san-selection-bg: var(--san-accent-pane);'), 'missing --san-selection-bg in ANY_SCOPE');
-  assert.ok(anyScope.includes('--san-selection-fg: var(--san-accent-on-pane);'), 'missing --san-selection-fg in ANY_SCOPE');
+  assert.ok(anyScope.includes('--san-selection-bg: var(--san-accent-container);'), 'missing --san-selection-bg in ANY_SCOPE');
+  assert.ok(anyScope.includes('--san-selection-fg: var(--san-accent-on-container);'), 'missing --san-selection-fg in ANY_SCOPE');
 
   for (const flavor of flavorIds) {
     const flavorBlock = blockOf(`[data-san-flavor="${flavor}"] {`);
@@ -551,4 +552,121 @@ test('the stylesheet wraps rules in @layer sanctuary.tokens', () => {
   const css = emitCss(palette, tokens);
   assert.match(css, /^\/\* Sanctuary design tokens\. Generated by scripts\/build\.ts; do not edit by hand\. \*\/\n\n@layer sanctuary\.tokens \{\n/);
   assert.ok(css.endsWith('\n}\n'), 'stylesheet does not end with closing layer brace');
+});
+
+test('size scale includes xs control/icon, target.min, and dedicated foundation/size.tokens.json', () => {
+  const css = emitCss(palette, tokens);
+  assert.match(css, /--san-size-control-xs: 1\.5rem;/);
+  assert.match(css, /--san-size-icon-xs: 0\.75rem;/);
+  assert.match(css, /--san-size-target-min: 2\.75rem;/);
+
+  const sizeFile = tokens.files['foundation/size.tokens.json'] as {
+    size: {
+      control: Record<string, { $value?: { value: number; unit: string } }>;
+      icon: Record<string, { $value?: { value: number; unit: string } }>;
+      target: Record<string, { $value?: { value: number; unit: string } }>;
+      measure: { $value: { value: number; unit: string } };
+    };
+  };
+  assert.deepEqual(sizeFile.size.control.xs.$value, { value: 1.5, unit: 'rem' });
+  assert.deepEqual(sizeFile.size.icon.xs.$value, { value: 0.75, unit: 'rem' });
+  assert.deepEqual(sizeFile.size.target.min.$value, { value: 2.75, unit: 'rem' });
+  assert.deepEqual(sizeFile.size.measure.$value, { value: 42, unit: 'rem' });
+  assert.deepEqual(Object.keys(sizeFile.size.control).filter((k) => !k.startsWith('$')), ['xs', 'sm', 'md', 'lg']);
+  assert.deepEqual(Object.keys(sizeFile.size.icon).filter((k) => !k.startsWith('$')), ['xs', 'sm', 'md', 'lg']);
+});
+
+test('foundation units and naming cleanup: border.width (sm/md/lg), space (px in px, 0-5), radius.full in px', () => {
+  const css = emitCss(palette, tokens);
+
+  assert.match(css, /--san-border-width-sm: 1px;/);
+  assert.match(css, /--san-border-width-md: 2px;/);
+  assert.match(css, /--san-border-width-lg: 3px;/);
+  assert.doesNotMatch(css, /--san-border-width-(hairline|came|heavy)\b/);
+
+  assert.match(css, /--san-space-px: 1px;/);
+  assert.match(css, /--san-space-0-5: 0\.125rem;/);
+  assert.doesNotMatch(css, /--san-space-half\b/);
+
+  assert.match(css, /--san-radius-full: 9999px;/);
+
+  const spaceFile = tokens.files['foundation/space.tokens.json'] as {
+    space: Record<string, { $value?: { value: number; unit: string } }>;
+  };
+  assert.deepEqual(spaceFile.space.px.$value, { value: 1, unit: 'px' });
+  assert.deepEqual(spaceFile.space['0-5'].$value, { value: 0.125, unit: 'rem' });
+  assert.ok(!('half' in spaceFile.space), 'space.half must not exist');
+  assert.deepEqual(
+    Object.keys(spaceFile.space).filter((k) => !k.startsWith('$')).sort(),
+    ['0', '0-5', '1', '1-5', '10', '12', '16', '2', '2-5', '20', '24', '3', '32', '4', '5', '6', '8', 'px'],
+  );
+
+  const shapeFile = tokens.files['foundation/shape.tokens.json'] as {
+    radius: Record<string, { $value?: { value: number; unit: string } }>;
+  };
+  assert.deepEqual(shapeFile.radius.full.$value, { value: 9999, unit: 'px' });
+});
+
+test('border color roles replace lead and coexist with border.width in DTCG, CSS, and palette.json', () => {
+  const css = emitCss(palette, tokens);
+  assert.match(css, /--san-border:/);
+  assert.match(css, /--san-border-subtle:/);
+  assert.match(css, /--san-border-strong:/);
+  assert.match(css, /--san-border-came:/);
+  assert.match(css, /--san-border-width-sm: 1px;/);
+  assert.doesNotMatch(css, /--san-lead\b|--san-lead-/);
+
+  const shapeFile = tokens.files['foundation/shape.tokens.json'] as {
+    border: { width: Record<string, { $value?: { value: number; unit: string } }> };
+  };
+  assert.deepEqual(shapeFile.border.width.sm.$value, { value: 1, unit: 'px' });
+
+  for (const flavor of flavorIds) {
+    const flavorTree = tokens.files[`flavor/${flavor}.tokens.json`] as {
+      border: Record<string, unknown>;
+    };
+    assert.ok('border' in flavorTree, `${flavor} DTCG missing border group`);
+    assert.ok(!('lead' in flavorTree), `${flavor} DTCG still has lead group`);
+    assert.deepEqual(
+      Object.keys(flavorTree.border).filter((k) => k === '$root' || !k.startsWith('$')),
+      ['subtle', '$root', 'strong', 'came'],
+    );
+
+    const colors = data.flavors[flavor].colors as Record<string, unknown>;
+    for (const key of ['border', 'border-subtle', 'border-strong', 'border-came']) {
+      assert.ok(key in colors, `${flavor} palette.json missing ${key}`);
+    }
+    assert.equal(
+      Object.keys(colors).some((k) => k === 'lead' || k.startsWith('lead-')),
+      false,
+      `${flavor} palette.json still has lead* keys`,
+    );
+  }
+});
+
+test('glass, accent, and status roles use text, container, and on-container with zero remaining pane, on-pane, or ink tokens', () => {
+  const css = emitCss(palette, tokens);
+  assert.doesNotMatch(css, /--san-[a-z0-9-]*-(pane|on-pane|ink)\b/);
+  assert.match(css, /--san-window-a: var\(--san-accent-container\);/);
+  assert.match(css, /--san-accent-text:/);
+  assert.match(css, /--san-accent-container:/);
+  assert.match(css, /--san-accent-on-container:/);
+
+  for (const flavor of flavorIds) {
+    const colors = data.flavors[flavor].colors as Record<string, unknown>;
+    assert.equal(
+      Object.keys(colors).some((k) => /-(pane|on-pane|ink)$/.test(k)),
+      false,
+      `${flavor} palette.json still has -pane, -on-pane, or -ink keys`,
+    );
+    for (const role of ['text', 'container', 'on-container']) {
+      assert.ok(`accent-${role}` in colors, `${flavor} palette.json missing accent-${role}`);
+      for (const status of Object.keys(STATUS)) {
+        assert.ok(`${status}-${role}` in colors, `${flavor} palette.json missing ${status}-${role}`);
+      }
+      for (const id of pigmentIds) {
+        assert.ok(`glass-${id}-${role}` in colors, `${flavor} palette.json missing glass-${id}-${role}`);
+      }
+    }
+  }
 });

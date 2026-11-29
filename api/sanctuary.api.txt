@@ -21,11 +21,11 @@ attribute data-san-glazing=pot-metal
 attribute data-san-window=harmonic
 attribute data-san-window=mono
 css --san-accent
-css --san-accent-ink
+css --san-accent-container
 css --san-accent-lume
 css --san-accent-on
-css --san-accent-on-pane
-css --san-accent-pane
+css --san-accent-on-container
+css --san-accent-text
 css --san-ansi-black
 css --san-ansi-blue
 css --san-ansi-bright-black
@@ -45,10 +45,14 @@ css --san-ansi-yellow
 css --san-blur-lg
 css --san-blur-md
 css --san-blur-sm
+css --san-border
+css --san-border-came
 css --san-border-disabled
-css --san-border-width-came
-css --san-border-width-hairline
-css --san-border-width-heavy
+css --san-border-strong
+css --san-border-subtle
+css --san-border-width-lg
+css --san-border-width-md
+css --san-border-width-sm
 css --san-cast-lg
 css --san-cast-md
 css --san-cast-sm
@@ -56,6 +60,7 @@ css --san-danger
 css --san-danger-cast-lg
 css --san-danger-cast-md
 css --san-danger-cast-sm
+css --san-danger-container
 css --san-danger-glaze-bg
 css --san-danger-glaze-bg-hover
 css --san-danger-glaze-blur
@@ -63,11 +68,10 @@ css --san-danger-glaze-border
 css --san-danger-glaze-fg
 css --san-danger-glaze-glow
 css --san-danger-glaze-sheen
-css --san-danger-ink
 css --san-danger-lume
 css --san-danger-on
-css --san-danger-on-pane
-css --san-danger-pane
+css --san-danger-on-container
+css --san-danger-text
 css --san-duration-base
 css --san-duration-fast
 css --san-duration-instant
@@ -97,77 +101,77 @@ css --san-font-weight-medium
 css --san-font-weight-regular
 css --san-font-weight-semibold
 css --san-glass-amber
-css --san-glass-amber-ink
+css --san-glass-amber-container
 css --san-glass-amber-lume
 css --san-glass-amber-on
-css --san-glass-amber-on-pane
-css --san-glass-amber-pane
+css --san-glass-amber-on-container
+css --san-glass-amber-text
 css --san-glass-amethyst
-css --san-glass-amethyst-ink
+css --san-glass-amethyst-container
 css --san-glass-amethyst-lume
 css --san-glass-amethyst-on
-css --san-glass-amethyst-on-pane
-css --san-glass-amethyst-pane
+css --san-glass-amethyst-on-container
+css --san-glass-amethyst-text
 css --san-glass-azure
-css --san-glass-azure-ink
+css --san-glass-azure-container
 css --san-glass-azure-lume
 css --san-glass-azure-on
-css --san-glass-azure-on-pane
-css --san-glass-azure-pane
+css --san-glass-azure-on-container
+css --san-glass-azure-text
 css --san-glass-cobalt
-css --san-glass-cobalt-ink
+css --san-glass-cobalt-container
 css --san-glass-cobalt-lume
 css --san-glass-cobalt-on
-css --san-glass-cobalt-on-pane
-css --san-glass-cobalt-pane
+css --san-glass-cobalt-on-container
+css --san-glass-cobalt-text
 css --san-glass-ember
-css --san-glass-ember-ink
+css --san-glass-ember-container
 css --san-glass-ember-lume
 css --san-glass-ember-on
-css --san-glass-ember-on-pane
-css --san-glass-ember-pane
+css --san-glass-ember-on-container
+css --san-glass-ember-text
 css --san-glass-gilt
-css --san-glass-gilt-ink
+css --san-glass-gilt-container
 css --san-glass-gilt-lume
 css --san-glass-gilt-on
-css --san-glass-gilt-on-pane
-css --san-glass-gilt-pane
+css --san-glass-gilt-on-container
+css --san-glass-gilt-text
 css --san-glass-indigo
-css --san-glass-indigo-ink
+css --san-glass-indigo-container
 css --san-glass-indigo-lume
 css --san-glass-indigo-on
-css --san-glass-indigo-on-pane
-css --san-glass-indigo-pane
+css --san-glass-indigo-on-container
+css --san-glass-indigo-text
 css --san-glass-murrey
-css --san-glass-murrey-ink
+css --san-glass-murrey-container
 css --san-glass-murrey-lume
 css --san-glass-murrey-on
-css --san-glass-murrey-on-pane
-css --san-glass-murrey-pane
+css --san-glass-murrey-on-container
+css --san-glass-murrey-text
 css --san-glass-rose
-css --san-glass-rose-ink
+css --san-glass-rose-container
 css --san-glass-rose-lume
 css --san-glass-rose-on
-css --san-glass-rose-on-pane
-css --san-glass-rose-pane
+css --san-glass-rose-on-container
+css --san-glass-rose-text
 css --san-glass-ruby
-css --san-glass-ruby-ink
+css --san-glass-ruby-container
 css --san-glass-ruby-lume
 css --san-glass-ruby-on
-css --san-glass-ruby-on-pane
-css --san-glass-ruby-pane
+css --san-glass-ruby-on-container
+css --san-glass-ruby-text
 css --san-glass-verdure
-css --san-glass-verdure-ink
+css --san-glass-verdure-container
 css --san-glass-verdure-lume
 css --san-glass-verdure-on
-css --san-glass-verdure-on-pane
-css --san-glass-verdure-pane
+css --san-glass-verdure-on-container
+css --san-glass-verdure-text
 css --san-glass-viridian
-css --san-glass-viridian-ink
+css --san-glass-viridian-container
 css --san-glass-viridian-lume
 css --san-glass-viridian-on
-css --san-glass-viridian-on-pane
-css --san-glass-viridian-pane
+css --san-glass-viridian-on-container
+css --san-glass-viridian-text
 css --san-glaze-bg
 css --san-glaze-bg-hover
 css --san-glaze-blur
@@ -179,6 +183,7 @@ css --san-info
 css --san-info-cast-lg
 css --san-info-cast-md
 css --san-info-cast-sm
+css --san-info-container
 css --san-info-glaze-bg
 css --san-info-glaze-bg-hover
 css --san-info-glaze-blur
@@ -186,15 +191,10 @@ css --san-info-glaze-border
 css --san-info-glaze-fg
 css --san-info-glaze-glow
 css --san-info-glaze-sheen
-css --san-info-ink
 css --san-info-lume
 css --san-info-on
-css --san-info-on-pane
-css --san-info-pane
-css --san-lead
-css --san-lead-came
-css --san-lead-soft
-css --san-lead-strong
+css --san-info-on-container
+css --san-info-text
 css --san-light
 css --san-opacity-disabled-container
 css --san-opacity-disabled-content
@@ -216,11 +216,15 @@ css --san-shape-ogive
 css --san-size-control-lg
 css --san-size-control-md
 css --san-size-control-sm
+css --san-size-control-xs
 css --san-size-icon-lg
 css --san-size-icon-md
 css --san-size-icon-sm
+css --san-size-icon-xs
 css --san-size-measure
+css --san-size-target-min
 css --san-space-0
+css --san-space-0-5
 css --san-space-1
 css --san-space-1-5
 css --san-space-10
@@ -236,7 +240,6 @@ css --san-space-4
 css --san-space-5
 css --san-space-6
 css --san-space-8
-css --san-space-half
 css --san-space-px
 css --san-state-layer-focus
 css --san-state-layer-hover
@@ -245,6 +248,7 @@ css --san-success
 css --san-success-cast-lg
 css --san-success-cast-md
 css --san-success-cast-sm
+css --san-success-container
 css --san-success-glaze-bg
 css --san-success-glaze-bg-hover
 css --san-success-glaze-blur
@@ -252,11 +256,10 @@ css --san-success-glaze-border
 css --san-success-glaze-fg
 css --san-success-glaze-glow
 css --san-success-glaze-sheen
-css --san-success-ink
 css --san-success-lume
 css --san-success-on
-css --san-success-on-pane
-css --san-success-pane
+css --san-success-on-container
+css --san-success-text
 css --san-surface
 css --san-surface-disabled
 css --san-surface-inverse
@@ -397,6 +400,7 @@ css --san-warning
 css --san-warning-cast-lg
 css --san-warning-cast-md
 css --san-warning-cast-sm
+css --san-warning-container
 css --san-warning-glaze-bg
 css --san-warning-glaze-bg-hover
 css --san-warning-glaze-blur
@@ -404,11 +408,10 @@ css --san-warning-glaze-border
 css --san-warning-glaze-fg
 css --san-warning-glaze-glow
 css --san-warning-glaze-sheen
-css --san-warning-ink
 css --san-warning-lume
 css --san-warning-on
-css --san-warning-on-pane
-css --san-warning-pane
+css --san-warning-on-container
+css --san-warning-text
 css --san-window
 css --san-window-a
 css --san-window-aureole
@@ -451,6 +454,7 @@ file tokens/foundation/elevation.tokens.json
 file tokens/foundation/layout.tokens.json
 file tokens/foundation/motion.tokens.json
 file tokens/foundation/shape.tokens.json
+file tokens/foundation/size.tokens.json
 file tokens/foundation/space.tokens.json
 file tokens/foundation/typography.tokens.json
 file tokens/pigment.tokens.json
@@ -461,16 +465,16 @@ palette defaultGlazing
 palette defaultWindow
 palette flavors.<flavor>.accent
 palette flavors.<flavor>.blurb
-palette flavors.<flavor>.colors.accent-ink.hex
-palette flavors.<flavor>.colors.accent-ink.oklch
+palette flavors.<flavor>.colors.accent-container.hex
+palette flavors.<flavor>.colors.accent-container.oklch
 palette flavors.<flavor>.colors.accent-lume.hex
 palette flavors.<flavor>.colors.accent-lume.oklch
-palette flavors.<flavor>.colors.accent-on-pane.hex
-palette flavors.<flavor>.colors.accent-on-pane.oklch
+palette flavors.<flavor>.colors.accent-on-container.hex
+palette flavors.<flavor>.colors.accent-on-container.oklch
 palette flavors.<flavor>.colors.accent-on.hex
 palette flavors.<flavor>.colors.accent-on.oklch
-palette flavors.<flavor>.colors.accent-pane.hex
-palette flavors.<flavor>.colors.accent-pane.oklch
+palette flavors.<flavor>.colors.accent-text.hex
+palette flavors.<flavor>.colors.accent-text.oklch
 palette flavors.<flavor>.colors.accent.hex
 palette flavors.<flavor>.colors.accent.oklch
 palette flavors.<flavor>.colors.ansi-black.hex
@@ -505,182 +509,182 @@ palette flavors.<flavor>.colors.ansi-white.hex
 palette flavors.<flavor>.colors.ansi-white.oklch
 palette flavors.<flavor>.colors.ansi-yellow.hex
 palette flavors.<flavor>.colors.ansi-yellow.oklch
-palette flavors.<flavor>.colors.danger-ink.hex
-palette flavors.<flavor>.colors.danger-ink.oklch
+palette flavors.<flavor>.colors.border-came.hex
+palette flavors.<flavor>.colors.border-came.oklch
+palette flavors.<flavor>.colors.border-strong.hex
+palette flavors.<flavor>.colors.border-strong.oklch
+palette flavors.<flavor>.colors.border-subtle.hex
+palette flavors.<flavor>.colors.border-subtle.oklch
+palette flavors.<flavor>.colors.border.hex
+palette flavors.<flavor>.colors.border.oklch
+palette flavors.<flavor>.colors.danger-container.hex
+palette flavors.<flavor>.colors.danger-container.oklch
 palette flavors.<flavor>.colors.danger-lume.hex
 palette flavors.<flavor>.colors.danger-lume.oklch
-palette flavors.<flavor>.colors.danger-on-pane.hex
-palette flavors.<flavor>.colors.danger-on-pane.oklch
+palette flavors.<flavor>.colors.danger-on-container.hex
+palette flavors.<flavor>.colors.danger-on-container.oklch
 palette flavors.<flavor>.colors.danger-on.hex
 palette flavors.<flavor>.colors.danger-on.oklch
-palette flavors.<flavor>.colors.danger-pane.hex
-palette flavors.<flavor>.colors.danger-pane.oklch
+palette flavors.<flavor>.colors.danger-text.hex
+palette flavors.<flavor>.colors.danger-text.oklch
 palette flavors.<flavor>.colors.danger.hex
 palette flavors.<flavor>.colors.danger.oklch
-palette flavors.<flavor>.colors.glass-amber-ink.hex
-palette flavors.<flavor>.colors.glass-amber-ink.oklch
+palette flavors.<flavor>.colors.glass-amber-container.hex
+palette flavors.<flavor>.colors.glass-amber-container.oklch
 palette flavors.<flavor>.colors.glass-amber-lume.hex
 palette flavors.<flavor>.colors.glass-amber-lume.oklch
-palette flavors.<flavor>.colors.glass-amber-on-pane.hex
-palette flavors.<flavor>.colors.glass-amber-on-pane.oklch
+palette flavors.<flavor>.colors.glass-amber-on-container.hex
+palette flavors.<flavor>.colors.glass-amber-on-container.oklch
 palette flavors.<flavor>.colors.glass-amber-on.hex
 palette flavors.<flavor>.colors.glass-amber-on.oklch
-palette flavors.<flavor>.colors.glass-amber-pane.hex
-palette flavors.<flavor>.colors.glass-amber-pane.oklch
+palette flavors.<flavor>.colors.glass-amber-text.hex
+palette flavors.<flavor>.colors.glass-amber-text.oklch
 palette flavors.<flavor>.colors.glass-amber.hex
 palette flavors.<flavor>.colors.glass-amber.oklch
-palette flavors.<flavor>.colors.glass-amethyst-ink.hex
-palette flavors.<flavor>.colors.glass-amethyst-ink.oklch
+palette flavors.<flavor>.colors.glass-amethyst-container.hex
+palette flavors.<flavor>.colors.glass-amethyst-container.oklch
 palette flavors.<flavor>.colors.glass-amethyst-lume.hex
 palette flavors.<flavor>.colors.glass-amethyst-lume.oklch
-palette flavors.<flavor>.colors.glass-amethyst-on-pane.hex
-palette flavors.<flavor>.colors.glass-amethyst-on-pane.oklch
+palette flavors.<flavor>.colors.glass-amethyst-on-container.hex
+palette flavors.<flavor>.colors.glass-amethyst-on-container.oklch
 palette flavors.<flavor>.colors.glass-amethyst-on.hex
 palette flavors.<flavor>.colors.glass-amethyst-on.oklch
-palette flavors.<flavor>.colors.glass-amethyst-pane.hex
-palette flavors.<flavor>.colors.glass-amethyst-pane.oklch
+palette flavors.<flavor>.colors.glass-amethyst-text.hex
+palette flavors.<flavor>.colors.glass-amethyst-text.oklch
 palette flavors.<flavor>.colors.glass-amethyst.hex
 palette flavors.<flavor>.colors.glass-amethyst.oklch
-palette flavors.<flavor>.colors.glass-azure-ink.hex
-palette flavors.<flavor>.colors.glass-azure-ink.oklch
+palette flavors.<flavor>.colors.glass-azure-container.hex
+palette flavors.<flavor>.colors.glass-azure-container.oklch
 palette flavors.<flavor>.colors.glass-azure-lume.hex
 palette flavors.<flavor>.colors.glass-azure-lume.oklch
-palette flavors.<flavor>.colors.glass-azure-on-pane.hex
-palette flavors.<flavor>.colors.glass-azure-on-pane.oklch
+palette flavors.<flavor>.colors.glass-azure-on-container.hex
+palette flavors.<flavor>.colors.glass-azure-on-container.oklch
 palette flavors.<flavor>.colors.glass-azure-on.hex
 palette flavors.<flavor>.colors.glass-azure-on.oklch
-palette flavors.<flavor>.colors.glass-azure-pane.hex
-palette flavors.<flavor>.colors.glass-azure-pane.oklch
+palette flavors.<flavor>.colors.glass-azure-text.hex
+palette flavors.<flavor>.colors.glass-azure-text.oklch
 palette flavors.<flavor>.colors.glass-azure.hex
 palette flavors.<flavor>.colors.glass-azure.oklch
-palette flavors.<flavor>.colors.glass-cobalt-ink.hex
-palette flavors.<flavor>.colors.glass-cobalt-ink.oklch
+palette flavors.<flavor>.colors.glass-cobalt-container.hex
+palette flavors.<flavor>.colors.glass-cobalt-container.oklch
 palette flavors.<flavor>.colors.glass-cobalt-lume.hex
 palette flavors.<flavor>.colors.glass-cobalt-lume.oklch
-palette flavors.<flavor>.colors.glass-cobalt-on-pane.hex
-palette flavors.<flavor>.colors.glass-cobalt-on-pane.oklch
+palette flavors.<flavor>.colors.glass-cobalt-on-container.hex
+palette flavors.<flavor>.colors.glass-cobalt-on-container.oklch
 palette flavors.<flavor>.colors.glass-cobalt-on.hex
 palette flavors.<flavor>.colors.glass-cobalt-on.oklch
-palette flavors.<flavor>.colors.glass-cobalt-pane.hex
-palette flavors.<flavor>.colors.glass-cobalt-pane.oklch
+palette flavors.<flavor>.colors.glass-cobalt-text.hex
+palette flavors.<flavor>.colors.glass-cobalt-text.oklch
 palette flavors.<flavor>.colors.glass-cobalt.hex
 palette flavors.<flavor>.colors.glass-cobalt.oklch
-palette flavors.<flavor>.colors.glass-ember-ink.hex
-palette flavors.<flavor>.colors.glass-ember-ink.oklch
+palette flavors.<flavor>.colors.glass-ember-container.hex
+palette flavors.<flavor>.colors.glass-ember-container.oklch
 palette flavors.<flavor>.colors.glass-ember-lume.hex
 palette flavors.<flavor>.colors.glass-ember-lume.oklch
-palette flavors.<flavor>.colors.glass-ember-on-pane.hex
-palette flavors.<flavor>.colors.glass-ember-on-pane.oklch
+palette flavors.<flavor>.colors.glass-ember-on-container.hex
+palette flavors.<flavor>.colors.glass-ember-on-container.oklch
 palette flavors.<flavor>.colors.glass-ember-on.hex
 palette flavors.<flavor>.colors.glass-ember-on.oklch
-palette flavors.<flavor>.colors.glass-ember-pane.hex
-palette flavors.<flavor>.colors.glass-ember-pane.oklch
+palette flavors.<flavor>.colors.glass-ember-text.hex
+palette flavors.<flavor>.colors.glass-ember-text.oklch
 palette flavors.<flavor>.colors.glass-ember.hex
 palette flavors.<flavor>.colors.glass-ember.oklch
-palette flavors.<flavor>.colors.glass-gilt-ink.hex
-palette flavors.<flavor>.colors.glass-gilt-ink.oklch
+palette flavors.<flavor>.colors.glass-gilt-container.hex
+palette flavors.<flavor>.colors.glass-gilt-container.oklch
 palette flavors.<flavor>.colors.glass-gilt-lume.hex
 palette flavors.<flavor>.colors.glass-gilt-lume.oklch
-palette flavors.<flavor>.colors.glass-gilt-on-pane.hex
-palette flavors.<flavor>.colors.glass-gilt-on-pane.oklch
+palette flavors.<flavor>.colors.glass-gilt-on-container.hex
+palette flavors.<flavor>.colors.glass-gilt-on-container.oklch
 palette flavors.<flavor>.colors.glass-gilt-on.hex
 palette flavors.<flavor>.colors.glass-gilt-on.oklch
-palette flavors.<flavor>.colors.glass-gilt-pane.hex
-palette flavors.<flavor>.colors.glass-gilt-pane.oklch
+palette flavors.<flavor>.colors.glass-gilt-text.hex
+palette flavors.<flavor>.colors.glass-gilt-text.oklch
 palette flavors.<flavor>.colors.glass-gilt.hex
 palette flavors.<flavor>.colors.glass-gilt.oklch
-palette flavors.<flavor>.colors.glass-indigo-ink.hex
-palette flavors.<flavor>.colors.glass-indigo-ink.oklch
+palette flavors.<flavor>.colors.glass-indigo-container.hex
+palette flavors.<flavor>.colors.glass-indigo-container.oklch
 palette flavors.<flavor>.colors.glass-indigo-lume.hex
 palette flavors.<flavor>.colors.glass-indigo-lume.oklch
-palette flavors.<flavor>.colors.glass-indigo-on-pane.hex
-palette flavors.<flavor>.colors.glass-indigo-on-pane.oklch
+palette flavors.<flavor>.colors.glass-indigo-on-container.hex
+palette flavors.<flavor>.colors.glass-indigo-on-container.oklch
 palette flavors.<flavor>.colors.glass-indigo-on.hex
 palette flavors.<flavor>.colors.glass-indigo-on.oklch
-palette flavors.<flavor>.colors.glass-indigo-pane.hex
-palette flavors.<flavor>.colors.glass-indigo-pane.oklch
+palette flavors.<flavor>.colors.glass-indigo-text.hex
+palette flavors.<flavor>.colors.glass-indigo-text.oklch
 palette flavors.<flavor>.colors.glass-indigo.hex
 palette flavors.<flavor>.colors.glass-indigo.oklch
-palette flavors.<flavor>.colors.glass-murrey-ink.hex
-palette flavors.<flavor>.colors.glass-murrey-ink.oklch
+palette flavors.<flavor>.colors.glass-murrey-container.hex
+palette flavors.<flavor>.colors.glass-murrey-container.oklch
 palette flavors.<flavor>.colors.glass-murrey-lume.hex
 palette flavors.<flavor>.colors.glass-murrey-lume.oklch
-palette flavors.<flavor>.colors.glass-murrey-on-pane.hex
-palette flavors.<flavor>.colors.glass-murrey-on-pane.oklch
+palette flavors.<flavor>.colors.glass-murrey-on-container.hex
+palette flavors.<flavor>.colors.glass-murrey-on-container.oklch
 palette flavors.<flavor>.colors.glass-murrey-on.hex
 palette flavors.<flavor>.colors.glass-murrey-on.oklch
-palette flavors.<flavor>.colors.glass-murrey-pane.hex
-palette flavors.<flavor>.colors.glass-murrey-pane.oklch
+palette flavors.<flavor>.colors.glass-murrey-text.hex
+palette flavors.<flavor>.colors.glass-murrey-text.oklch
 palette flavors.<flavor>.colors.glass-murrey.hex
 palette flavors.<flavor>.colors.glass-murrey.oklch
-palette flavors.<flavor>.colors.glass-rose-ink.hex
-palette flavors.<flavor>.colors.glass-rose-ink.oklch
+palette flavors.<flavor>.colors.glass-rose-container.hex
+palette flavors.<flavor>.colors.glass-rose-container.oklch
 palette flavors.<flavor>.colors.glass-rose-lume.hex
 palette flavors.<flavor>.colors.glass-rose-lume.oklch
-palette flavors.<flavor>.colors.glass-rose-on-pane.hex
-palette flavors.<flavor>.colors.glass-rose-on-pane.oklch
+palette flavors.<flavor>.colors.glass-rose-on-container.hex
+palette flavors.<flavor>.colors.glass-rose-on-container.oklch
 palette flavors.<flavor>.colors.glass-rose-on.hex
 palette flavors.<flavor>.colors.glass-rose-on.oklch
-palette flavors.<flavor>.colors.glass-rose-pane.hex
-palette flavors.<flavor>.colors.glass-rose-pane.oklch
+palette flavors.<flavor>.colors.glass-rose-text.hex
+palette flavors.<flavor>.colors.glass-rose-text.oklch
 palette flavors.<flavor>.colors.glass-rose.hex
 palette flavors.<flavor>.colors.glass-rose.oklch
-palette flavors.<flavor>.colors.glass-ruby-ink.hex
-palette flavors.<flavor>.colors.glass-ruby-ink.oklch
+palette flavors.<flavor>.colors.glass-ruby-container.hex
+palette flavors.<flavor>.colors.glass-ruby-container.oklch
 palette flavors.<flavor>.colors.glass-ruby-lume.hex
 palette flavors.<flavor>.colors.glass-ruby-lume.oklch
-palette flavors.<flavor>.colors.glass-ruby-on-pane.hex
-palette flavors.<flavor>.colors.glass-ruby-on-pane.oklch
+palette flavors.<flavor>.colors.glass-ruby-on-container.hex
+palette flavors.<flavor>.colors.glass-ruby-on-container.oklch
 palette flavors.<flavor>.colors.glass-ruby-on.hex
 palette flavors.<flavor>.colors.glass-ruby-on.oklch
-palette flavors.<flavor>.colors.glass-ruby-pane.hex
-palette flavors.<flavor>.colors.glass-ruby-pane.oklch
+palette flavors.<flavor>.colors.glass-ruby-text.hex
+palette flavors.<flavor>.colors.glass-ruby-text.oklch
 palette flavors.<flavor>.colors.glass-ruby.hex
 palette flavors.<flavor>.colors.glass-ruby.oklch
-palette flavors.<flavor>.colors.glass-verdure-ink.hex
-palette flavors.<flavor>.colors.glass-verdure-ink.oklch
+palette flavors.<flavor>.colors.glass-verdure-container.hex
+palette flavors.<flavor>.colors.glass-verdure-container.oklch
 palette flavors.<flavor>.colors.glass-verdure-lume.hex
 palette flavors.<flavor>.colors.glass-verdure-lume.oklch
-palette flavors.<flavor>.colors.glass-verdure-on-pane.hex
-palette flavors.<flavor>.colors.glass-verdure-on-pane.oklch
+palette flavors.<flavor>.colors.glass-verdure-on-container.hex
+palette flavors.<flavor>.colors.glass-verdure-on-container.oklch
 palette flavors.<flavor>.colors.glass-verdure-on.hex
 palette flavors.<flavor>.colors.glass-verdure-on.oklch
-palette flavors.<flavor>.colors.glass-verdure-pane.hex
-palette flavors.<flavor>.colors.glass-verdure-pane.oklch
+palette flavors.<flavor>.colors.glass-verdure-text.hex
+palette flavors.<flavor>.colors.glass-verdure-text.oklch
 palette flavors.<flavor>.colors.glass-verdure.hex
 palette flavors.<flavor>.colors.glass-verdure.oklch
-palette flavors.<flavor>.colors.glass-viridian-ink.hex
-palette flavors.<flavor>.colors.glass-viridian-ink.oklch
+palette flavors.<flavor>.colors.glass-viridian-container.hex
+palette flavors.<flavor>.colors.glass-viridian-container.oklch
 palette flavors.<flavor>.colors.glass-viridian-lume.hex
 palette flavors.<flavor>.colors.glass-viridian-lume.oklch
-palette flavors.<flavor>.colors.glass-viridian-on-pane.hex
-palette flavors.<flavor>.colors.glass-viridian-on-pane.oklch
+palette flavors.<flavor>.colors.glass-viridian-on-container.hex
+palette flavors.<flavor>.colors.glass-viridian-on-container.oklch
 palette flavors.<flavor>.colors.glass-viridian-on.hex
 palette flavors.<flavor>.colors.glass-viridian-on.oklch
-palette flavors.<flavor>.colors.glass-viridian-pane.hex
-palette flavors.<flavor>.colors.glass-viridian-pane.oklch
+palette flavors.<flavor>.colors.glass-viridian-text.hex
+palette flavors.<flavor>.colors.glass-viridian-text.oklch
 palette flavors.<flavor>.colors.glass-viridian.hex
 palette flavors.<flavor>.colors.glass-viridian.oklch
-palette flavors.<flavor>.colors.info-ink.hex
-palette flavors.<flavor>.colors.info-ink.oklch
+palette flavors.<flavor>.colors.info-container.hex
+palette flavors.<flavor>.colors.info-container.oklch
 palette flavors.<flavor>.colors.info-lume.hex
 palette flavors.<flavor>.colors.info-lume.oklch
-palette flavors.<flavor>.colors.info-on-pane.hex
-palette flavors.<flavor>.colors.info-on-pane.oklch
+palette flavors.<flavor>.colors.info-on-container.hex
+palette flavors.<flavor>.colors.info-on-container.oklch
 palette flavors.<flavor>.colors.info-on.hex
 palette flavors.<flavor>.colors.info-on.oklch
-palette flavors.<flavor>.colors.info-pane.hex
-palette flavors.<flavor>.colors.info-pane.oklch
+palette flavors.<flavor>.colors.info-text.hex
+palette flavors.<flavor>.colors.info-text.oklch
 palette flavors.<flavor>.colors.info.hex
 palette flavors.<flavor>.colors.info.oklch
-palette flavors.<flavor>.colors.lead-came.hex
-palette flavors.<flavor>.colors.lead-came.oklch
-palette flavors.<flavor>.colors.lead-soft.hex
-palette flavors.<flavor>.colors.lead-soft.oklch
-palette flavors.<flavor>.colors.lead-strong.hex
-palette flavors.<flavor>.colors.lead-strong.oklch
-palette flavors.<flavor>.colors.lead.hex
-palette flavors.<flavor>.colors.lead.oklch
 palette flavors.<flavor>.colors.scrim.alpha
 palette flavors.<flavor>.colors.scrim.hex
 palette flavors.<flavor>.colors.scrim.oklch
@@ -688,16 +692,16 @@ palette flavors.<flavor>.colors.selection-bg.hex
 palette flavors.<flavor>.colors.selection-bg.oklch
 palette flavors.<flavor>.colors.selection-fg.hex
 palette flavors.<flavor>.colors.selection-fg.oklch
-palette flavors.<flavor>.colors.success-ink.hex
-palette flavors.<flavor>.colors.success-ink.oklch
+palette flavors.<flavor>.colors.success-container.hex
+palette flavors.<flavor>.colors.success-container.oklch
 palette flavors.<flavor>.colors.success-lume.hex
 palette flavors.<flavor>.colors.success-lume.oklch
-palette flavors.<flavor>.colors.success-on-pane.hex
-palette flavors.<flavor>.colors.success-on-pane.oklch
+palette flavors.<flavor>.colors.success-on-container.hex
+palette flavors.<flavor>.colors.success-on-container.oklch
 palette flavors.<flavor>.colors.success-on.hex
 palette flavors.<flavor>.colors.success-on.oklch
-palette flavors.<flavor>.colors.success-pane.hex
-palette flavors.<flavor>.colors.success-pane.oklch
+palette flavors.<flavor>.colors.success-text.hex
+palette flavors.<flavor>.colors.success-text.oklch
 palette flavors.<flavor>.colors.success.hex
 palette flavors.<flavor>.colors.success.oklch
 palette flavors.<flavor>.colors.surface-inverse.hex
@@ -756,16 +760,16 @@ palette flavors.<flavor>.colors.umbra-ambient.oklch
 palette flavors.<flavor>.colors.umbra-key.alpha
 palette flavors.<flavor>.colors.umbra-key.hex
 palette flavors.<flavor>.colors.umbra-key.oklch
-palette flavors.<flavor>.colors.warning-ink.hex
-palette flavors.<flavor>.colors.warning-ink.oklch
+palette flavors.<flavor>.colors.warning-container.hex
+palette flavors.<flavor>.colors.warning-container.oklch
 palette flavors.<flavor>.colors.warning-lume.hex
 palette flavors.<flavor>.colors.warning-lume.oklch
-palette flavors.<flavor>.colors.warning-on-pane.hex
-palette flavors.<flavor>.colors.warning-on-pane.oklch
+palette flavors.<flavor>.colors.warning-on-container.hex
+palette flavors.<flavor>.colors.warning-on-container.oklch
 palette flavors.<flavor>.colors.warning-on.hex
 palette flavors.<flavor>.colors.warning-on.oklch
-palette flavors.<flavor>.colors.warning-pane.hex
-palette flavors.<flavor>.colors.warning-pane.oklch
+palette flavors.<flavor>.colors.warning-text.hex
+palette flavors.<flavor>.colors.warning-text.oklch
 palette flavors.<flavor>.colors.warning.hex
 palette flavors.<flavor>.colors.warning.oklch
 palette flavors.<flavor>.hour
@@ -831,17 +835,17 @@ palette windows: lancet
 palette windows: rosace
 palette windows: vesperal
 token accent/<accent>.tokens.json accent.$root
-token accent/<accent>.tokens.json accent.ink
+token accent/<accent>.tokens.json accent.container
 token accent/<accent>.tokens.json accent.lume
 token accent/<accent>.tokens.json accent.on
-token accent/<accent>.tokens.json accent.on-pane
-token accent/<accent>.tokens.json accent.pane
+token accent/<accent>.tokens.json accent.on-container
+token accent/<accent>.tokens.json accent.text
 token flavor/<flavor>.tokens.json accent.$root
-token flavor/<flavor>.tokens.json accent.ink
+token flavor/<flavor>.tokens.json accent.container
 token flavor/<flavor>.tokens.json accent.lume
 token flavor/<flavor>.tokens.json accent.on
-token flavor/<flavor>.tokens.json accent.on-pane
-token flavor/<flavor>.tokens.json accent.pane
+token flavor/<flavor>.tokens.json accent.on-container
+token flavor/<flavor>.tokens.json accent.text
 token flavor/<flavor>.tokens.json ansi.black
 token flavor/<flavor>.tokens.json ansi.blue
 token flavor/<flavor>.tokens.json ansi.bright-black
@@ -858,82 +862,82 @@ token flavor/<flavor>.tokens.json ansi.magenta
 token flavor/<flavor>.tokens.json ansi.red
 token flavor/<flavor>.tokens.json ansi.white
 token flavor/<flavor>.tokens.json ansi.yellow
+token flavor/<flavor>.tokens.json border.$root
+token flavor/<flavor>.tokens.json border.came
+token flavor/<flavor>.tokens.json border.strong
+token flavor/<flavor>.tokens.json border.subtle
 token flavor/<flavor>.tokens.json glass.amber.$root
-token flavor/<flavor>.tokens.json glass.amber.ink
+token flavor/<flavor>.tokens.json glass.amber.container
 token flavor/<flavor>.tokens.json glass.amber.lume
 token flavor/<flavor>.tokens.json glass.amber.on
-token flavor/<flavor>.tokens.json glass.amber.on-pane
-token flavor/<flavor>.tokens.json glass.amber.pane
+token flavor/<flavor>.tokens.json glass.amber.on-container
+token flavor/<flavor>.tokens.json glass.amber.text
 token flavor/<flavor>.tokens.json glass.amethyst.$root
-token flavor/<flavor>.tokens.json glass.amethyst.ink
+token flavor/<flavor>.tokens.json glass.amethyst.container
 token flavor/<flavor>.tokens.json glass.amethyst.lume
 token flavor/<flavor>.tokens.json glass.amethyst.on
-token flavor/<flavor>.tokens.json glass.amethyst.on-pane
-token flavor/<flavor>.tokens.json glass.amethyst.pane
+token flavor/<flavor>.tokens.json glass.amethyst.on-container
+token flavor/<flavor>.tokens.json glass.amethyst.text
 token flavor/<flavor>.tokens.json glass.azure.$root
-token flavor/<flavor>.tokens.json glass.azure.ink
+token flavor/<flavor>.tokens.json glass.azure.container
 token flavor/<flavor>.tokens.json glass.azure.lume
 token flavor/<flavor>.tokens.json glass.azure.on
-token flavor/<flavor>.tokens.json glass.azure.on-pane
-token flavor/<flavor>.tokens.json glass.azure.pane
+token flavor/<flavor>.tokens.json glass.azure.on-container
+token flavor/<flavor>.tokens.json glass.azure.text
 token flavor/<flavor>.tokens.json glass.cobalt.$root
-token flavor/<flavor>.tokens.json glass.cobalt.ink
+token flavor/<flavor>.tokens.json glass.cobalt.container
 token flavor/<flavor>.tokens.json glass.cobalt.lume
 token flavor/<flavor>.tokens.json glass.cobalt.on
-token flavor/<flavor>.tokens.json glass.cobalt.on-pane
-token flavor/<flavor>.tokens.json glass.cobalt.pane
+token flavor/<flavor>.tokens.json glass.cobalt.on-container
+token flavor/<flavor>.tokens.json glass.cobalt.text
 token flavor/<flavor>.tokens.json glass.ember.$root
-token flavor/<flavor>.tokens.json glass.ember.ink
+token flavor/<flavor>.tokens.json glass.ember.container
 token flavor/<flavor>.tokens.json glass.ember.lume
 token flavor/<flavor>.tokens.json glass.ember.on
-token flavor/<flavor>.tokens.json glass.ember.on-pane
-token flavor/<flavor>.tokens.json glass.ember.pane
+token flavor/<flavor>.tokens.json glass.ember.on-container
+token flavor/<flavor>.tokens.json glass.ember.text
 token flavor/<flavor>.tokens.json glass.gilt.$root
-token flavor/<flavor>.tokens.json glass.gilt.ink
+token flavor/<flavor>.tokens.json glass.gilt.container
 token flavor/<flavor>.tokens.json glass.gilt.lume
 token flavor/<flavor>.tokens.json glass.gilt.on
-token flavor/<flavor>.tokens.json glass.gilt.on-pane
-token flavor/<flavor>.tokens.json glass.gilt.pane
+token flavor/<flavor>.tokens.json glass.gilt.on-container
+token flavor/<flavor>.tokens.json glass.gilt.text
 token flavor/<flavor>.tokens.json glass.indigo.$root
-token flavor/<flavor>.tokens.json glass.indigo.ink
+token flavor/<flavor>.tokens.json glass.indigo.container
 token flavor/<flavor>.tokens.json glass.indigo.lume
 token flavor/<flavor>.tokens.json glass.indigo.on
-token flavor/<flavor>.tokens.json glass.indigo.on-pane
-token flavor/<flavor>.tokens.json glass.indigo.pane
+token flavor/<flavor>.tokens.json glass.indigo.on-container
+token flavor/<flavor>.tokens.json glass.indigo.text
 token flavor/<flavor>.tokens.json glass.murrey.$root
-token flavor/<flavor>.tokens.json glass.murrey.ink
+token flavor/<flavor>.tokens.json glass.murrey.container
 token flavor/<flavor>.tokens.json glass.murrey.lume
 token flavor/<flavor>.tokens.json glass.murrey.on
-token flavor/<flavor>.tokens.json glass.murrey.on-pane
-token flavor/<flavor>.tokens.json glass.murrey.pane
+token flavor/<flavor>.tokens.json glass.murrey.on-container
+token flavor/<flavor>.tokens.json glass.murrey.text
 token flavor/<flavor>.tokens.json glass.rose.$root
-token flavor/<flavor>.tokens.json glass.rose.ink
+token flavor/<flavor>.tokens.json glass.rose.container
 token flavor/<flavor>.tokens.json glass.rose.lume
 token flavor/<flavor>.tokens.json glass.rose.on
-token flavor/<flavor>.tokens.json glass.rose.on-pane
-token flavor/<flavor>.tokens.json glass.rose.pane
+token flavor/<flavor>.tokens.json glass.rose.on-container
+token flavor/<flavor>.tokens.json glass.rose.text
 token flavor/<flavor>.tokens.json glass.ruby.$root
-token flavor/<flavor>.tokens.json glass.ruby.ink
+token flavor/<flavor>.tokens.json glass.ruby.container
 token flavor/<flavor>.tokens.json glass.ruby.lume
 token flavor/<flavor>.tokens.json glass.ruby.on
-token flavor/<flavor>.tokens.json glass.ruby.on-pane
-token flavor/<flavor>.tokens.json glass.ruby.pane
+token flavor/<flavor>.tokens.json glass.ruby.on-container
+token flavor/<flavor>.tokens.json glass.ruby.text
 token flavor/<flavor>.tokens.json glass.verdure.$root
-token flavor/<flavor>.tokens.json glass.verdure.ink
+token flavor/<flavor>.tokens.json glass.verdure.container
 token flavor/<flavor>.tokens.json glass.verdure.lume
 token flavor/<flavor>.tokens.json glass.verdure.on
-token flavor/<flavor>.tokens.json glass.verdure.on-pane
-token flavor/<flavor>.tokens.json glass.verdure.pane
+token flavor/<flavor>.tokens.json glass.verdure.on-container
+token flavor/<flavor>.tokens.json glass.verdure.text
 token flavor/<flavor>.tokens.json glass.viridian.$root
-token flavor/<flavor>.tokens.json glass.viridian.ink
+token flavor/<flavor>.tokens.json glass.viridian.container
 token flavor/<flavor>.tokens.json glass.viridian.lume
 token flavor/<flavor>.tokens.json glass.viridian.on
-token flavor/<flavor>.tokens.json glass.viridian.on-pane
-token flavor/<flavor>.tokens.json glass.viridian.pane
-token flavor/<flavor>.tokens.json lead.$root
-token flavor/<flavor>.tokens.json lead.came
-token flavor/<flavor>.tokens.json lead.soft
-token flavor/<flavor>.tokens.json lead.strong
+token flavor/<flavor>.tokens.json glass.viridian.on-container
+token flavor/<flavor>.tokens.json glass.viridian.text
 token flavor/<flavor>.tokens.json scrim
 token flavor/<flavor>.tokens.json surface.$root
 token flavor/<flavor>.tokens.json surface.inverse
@@ -987,9 +991,9 @@ token foundation/motion.tokens.json ease.enter
 token foundation/motion.tokens.json ease.exit
 token foundation/motion.tokens.json ease.linear
 token foundation/motion.tokens.json ease.standard
-token foundation/shape.tokens.json border.width.came
-token foundation/shape.tokens.json border.width.hairline
-token foundation/shape.tokens.json border.width.heavy
+token foundation/shape.tokens.json border.width.lg
+token foundation/shape.tokens.json border.width.md
+token foundation/shape.tokens.json border.width.sm
 token foundation/shape.tokens.json radius.full
 token foundation/shape.tokens.json radius.lg
 token foundation/shape.tokens.json radius.md
@@ -997,14 +1001,18 @@ token foundation/shape.tokens.json radius.none
 token foundation/shape.tokens.json radius.sm
 token foundation/shape.tokens.json radius.xl
 token foundation/shape.tokens.json radius.xs
-token foundation/space.tokens.json size.control.lg
-token foundation/space.tokens.json size.control.md
-token foundation/space.tokens.json size.control.sm
-token foundation/space.tokens.json size.icon.lg
-token foundation/space.tokens.json size.icon.md
-token foundation/space.tokens.json size.icon.sm
-token foundation/space.tokens.json size.measure
+token foundation/size.tokens.json size.control.lg
+token foundation/size.tokens.json size.control.md
+token foundation/size.tokens.json size.control.sm
+token foundation/size.tokens.json size.control.xs
+token foundation/size.tokens.json size.icon.lg
+token foundation/size.tokens.json size.icon.md
+token foundation/size.tokens.json size.icon.sm
+token foundation/size.tokens.json size.icon.xs
+token foundation/size.tokens.json size.measure
+token foundation/size.tokens.json size.target.min
 token foundation/space.tokens.json space.0
+token foundation/space.tokens.json space.0-5
 token foundation/space.tokens.json space.1
 token foundation/space.tokens.json space.1-5
 token foundation/space.tokens.json space.10
@@ -1020,7 +1028,6 @@ token foundation/space.tokens.json space.4
 token foundation/space.tokens.json space.5
 token foundation/space.tokens.json space.6
 token foundation/space.tokens.json space.8
-token foundation/space.tokens.json space.half
 token foundation/space.tokens.json space.px
 token foundation/typography.tokens.json font.family.display
 token foundation/typography.tokens.json font.family.inscription
@@ -1181,25 +1188,25 @@ token pigment.tokens.json pigment.viridian.800
 token pigment.tokens.json pigment.viridian.900
 token pigment.tokens.json pigment.viridian.950
 token semantic.tokens.json danger.$root
-token semantic.tokens.json danger.ink
+token semantic.tokens.json danger.container
 token semantic.tokens.json danger.lume
 token semantic.tokens.json danger.on
-token semantic.tokens.json danger.on-pane
-token semantic.tokens.json danger.pane
+token semantic.tokens.json danger.on-container
+token semantic.tokens.json danger.text
 token semantic.tokens.json info.$root
-token semantic.tokens.json info.ink
+token semantic.tokens.json info.container
 token semantic.tokens.json info.lume
 token semantic.tokens.json info.on
-token semantic.tokens.json info.on-pane
-token semantic.tokens.json info.pane
+token semantic.tokens.json info.on-container
+token semantic.tokens.json info.text
 token semantic.tokens.json selection.bg
 token semantic.tokens.json selection.fg
 token semantic.tokens.json success.$root
-token semantic.tokens.json success.ink
+token semantic.tokens.json success.container
 token semantic.tokens.json success.lume
 token semantic.tokens.json success.on
-token semantic.tokens.json success.on-pane
-token semantic.tokens.json success.pane
+token semantic.tokens.json success.on-container
+token semantic.tokens.json success.text
 token semantic.tokens.json syntax.comment
 token semantic.tokens.json syntax.constant
 token semantic.tokens.json syntax.function
@@ -1214,11 +1221,11 @@ token semantic.tokens.json syntax.tag
 token semantic.tokens.json syntax.type
 token semantic.tokens.json syntax.variable
 token semantic.tokens.json warning.$root
-token semantic.tokens.json warning.ink
+token semantic.tokens.json warning.container
 token semantic.tokens.json warning.lume
 token semantic.tokens.json warning.on
-token semantic.tokens.json warning.on-pane
-token semantic.tokens.json warning.pane
+token semantic.tokens.json warning.on-container
+token semantic.tokens.json warning.text
 token semantic.tokens.json window.aureole
 token semantic.tokens.json window.jesse
 token semantic.tokens.json window.lancet

@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.amethyst.lume}"
     },
-    "ink": {
-      "$value": "{glass.amethyst.ink}"
+    "text": {
+      "$value": "{glass.amethyst.text}"
     },
-    "pane": {
-      "$value": "{glass.amethyst.pane}"
+    "container": {
+      "$value": "{glass.amethyst.container}"
     },
     "on": {
       "$value": "{glass.amethyst.on}"
     },
-    "on-pane": {
-      "$value": "{glass.amethyst.on-pane}"
+    "on-container": {
+      "$value": "{glass.amethyst.on-container}"
     }
   }
 }

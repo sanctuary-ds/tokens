@@ -19,7 +19,7 @@ interface PigmentDef extends Tint {
 }
 
 /** The roles every pigment plays in a flavor's glass; the `Role` type comes from this list. */
-export const GLASS_ROLES = ['$root', 'lume', 'ink', 'pane', 'on', 'on-pane'] as const;
+export const GLASS_ROLES = ['$root', 'lume', 'text', 'container', 'on', 'on-container'] as const;
 
 export type Role = (typeof GLASS_ROLES)[number];
 
@@ -32,7 +32,7 @@ interface FlavorDef {
   roles: Record<Role, Tone>;
   stone: Tint;
   surface: Record<string, number>;
-  lead: Record<string, number>;
+  border: Record<string, number>;
   ink: Tint;
   text: Record<string, number>;
   umbra: { lightness: number; key: number; ambient: number };
@@ -79,9 +79,9 @@ export type PigmentId = keyof typeof PIGMENTS;
 
 // Which tone of a pigment plays each glass role, by flavor mode.
 const ROLE_TONES: Record<'dark' | 'abyss' | 'light', Record<Role, Tone>> = {
-  dark: { $root: 300, lume: 200, ink: 200, pane: 800, on: 950, 'on-pane': 100 },
-  abyss: { $root: 400, lume: 300, ink: 300, pane: 900, on: 950, 'on-pane': 200 },
-  light: { $root: 600, lume: 400, ink: 700, pane: 100, on: 50, 'on-pane': 800 },
+  dark: { $root: 300, lume: 200, text: 200, container: 800, on: 950, 'on-container': 100 },
+  abyss: { $root: 400, lume: 300, text: 300, container: 900, on: 950, 'on-container': 200 },
+  light: { $root: 600, lume: 400, text: 700, container: 100, on: 50, 'on-container': 800 },
 };
 
 // Flavors are the canonical hours: the same building under four different lights.
@@ -95,7 +95,7 @@ export const FLAVORS = {
     roles: ROLE_TONES.light,
     stone: { hue: 85, chroma: 0.014 },
     surface: { sunken: 0.925, $root: 0.957, 'raised-1': 0.975, 'raised-2': 0.986, 'raised-3': 0.993, 'raised-4': 1 },
-    lead: { soft: 0.875, $root: 0.77, strong: 0.5, came: 0.24 },
+    border: { subtle: 0.875, $root: 0.77, strong: 0.5, came: 0.24 },
     ink: { hue: 285, chroma: 0.035 },
     text: { $root: 0.24, muted: 0.4, subtle: 0.5, disabled: 0.68 },
     umbra: { lightness: 0.25, key: 0.18, ambient: 0.1 },
@@ -110,7 +110,7 @@ export const FLAVORS = {
     roles: ROLE_TONES.dark,
     stone: { hue: 345, chroma: 0.012 },
     surface: { sunken: 0.175, $root: 0.205, 'raised-1': 0.237, 'raised-2': 0.268, 'raised-3': 0.3, 'raised-4': 0.335 },
-    lead: { soft: 0.31, $root: 0.385, strong: 0.52, came: 0.1 },
+    border: { subtle: 0.31, $root: 0.385, strong: 0.52, came: 0.1 },
     ink: { hue: 75, chroma: 0.03 },
     text: { $root: 0.93, muted: 0.79, subtle: 0.7, disabled: 0.48 },
     umbra: { lightness: 0.05, key: 0.55, ambient: 0.35 },
@@ -125,7 +125,7 @@ export const FLAVORS = {
     roles: ROLE_TONES.dark,
     stone: { hue: 265, chroma: 0.012 },
     surface: { sunken: 0.15, $root: 0.18, 'raised-1': 0.212, 'raised-2': 0.243, 'raised-3': 0.275, 'raised-4': 0.31 },
-    lead: { soft: 0.285, $root: 0.36, strong: 0.5, came: 0.08 },
+    border: { subtle: 0.285, $root: 0.36, strong: 0.5, came: 0.08 },
     ink: { hue: 85, chroma: 0.02 },
     text: { $root: 0.93, muted: 0.78, subtle: 0.68, disabled: 0.47 },
     umbra: { lightness: 0.04, key: 0.6, ambient: 0.4 },
@@ -140,7 +140,7 @@ export const FLAVORS = {
     roles: ROLE_TONES.abyss,
     stone: { hue: 285, chroma: 0.012 },
     surface: { sunken: 0.07, $root: 0.11, 'raised-1': 0.145, 'raised-2': 0.178, 'raised-3': 0.21, 'raised-4': 0.245 },
-    lead: { soft: 0.22, $root: 0.3, strong: 0.45, came: 0.04 },
+    border: { subtle: 0.22, $root: 0.3, strong: 0.45, came: 0.04 },
     ink: { hue: 90, chroma: 0.015 },
     text: { $root: 0.9, muted: 0.75, subtle: 0.63, disabled: 0.43 },
     umbra: { lightness: 0, key: 0.7, ambient: 0.5 },
@@ -168,7 +168,7 @@ export type WindowId = keyof typeof WINDOWS;
 
 // Window modes: how the cast light follows the accent, set with data-san-window. Mono is the default.
 export const WINDOW_MODES = {
-  mono: { name: 'Mono', source: 'one pigment', note: 'Pane, glass and lume of the current accent. The default.' },
+  mono: { name: 'Mono', source: 'one pigment', note: 'Container, glass and lume of the current accent. The default.' },
   harmonic: { name: 'Harmonic', source: 'accent and neighbours', note: 'The accent leaded with the pigments on either side of it.' },
 };
 export type WindowModeId = keyof typeof WINDOW_MODES;
@@ -225,14 +225,14 @@ function tinted(lightness: number, { hue, chroma }: Tint): ColorRecord {
 
 function stone(flavor: FlavorDef) {
   const map = (levels: Record<string, number>, tint: Tint): Record<string, ColorRecord> => Object.fromEntries(Object.entries(levels).map(([k, l]) => [k, tinted(l, tint)]));
-  const leadTint = { hue: flavor.stone.hue, chroma: flavor.stone.chroma * 1.3 };
+  const borderTint = { hue: flavor.stone.hue, chroma: flavor.stone.chroma * 1.3 };
   const surface = map(flavor.surface, flavor.stone);
   const text = map(flavor.text, flavor.ink);
   const shade = tinted(flavor.umbra.lightness, flavor.stone);
   return {
     surface: { ...surface, inverse: text.$root },
     text: { ...text, inverse: surface.$root },
-    lead: map(flavor.lead, leadTint),
+    border: map(flavor.border, borderTint),
     umbra: { key: withAlpha(shade, flavor.umbra.key), ambient: withAlpha(shade, flavor.umbra.ambient) },
     scrim: withAlpha(color(0, 0, 0), flavor.scrim),
   };

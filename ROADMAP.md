@@ -39,7 +39,7 @@ Each phase ends in a release to npm or in an internal change, and says which.
 
 ### Phase 2: TypeScript source (internal)
 
-- [x] Convert `src/`, `scripts/` and `test/` to TypeScript run directly by Node (type stripping, erasable syntax only), with Node 24 as the minimum.
+- [x] Convert `src/`, `scripts/` and `test/` to TypeScript run directly by Node (type stripping, erasable syntax only), originally targeting Node 24 as the minimum (currently Node 26 per `package.json`).
 - [x] Check the types with `pnpm run typecheck` in CI and before each release.
 
 No release: the source is not published, so the package did not change.

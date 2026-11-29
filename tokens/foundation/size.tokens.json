@@ -1,0 +1,76 @@
+{
+  "size": {
+    "control": {
+      "$type": "dimension",
+      "xs": {
+        "$value": {
+          "value": 1.5,
+          "unit": "rem"
+        }
+      },
+      "sm": {
+        "$value": {
+          "value": 2,
+          "unit": "rem"
+        }
+      },
+      "md": {
+        "$value": {
+          "value": 2.5,
+          "unit": "rem"
+        }
+      },
+      "lg": {
+        "$value": {
+          "value": 3,
+          "unit": "rem"
+        }
+      }
+    },
+    "icon": {
+      "$type": "dimension",
+      "xs": {
+        "$value": {
+          "value": 0.75,
+          "unit": "rem"
+        }
+      },
+      "sm": {
+        "$value": {
+          "value": 1,
+          "unit": "rem"
+        }
+      },
+      "md": {
+        "$value": {
+          "value": 1.25,
+          "unit": "rem"
+        }
+      },
+      "lg": {
+        "$value": {
+          "value": 1.5,
+          "unit": "rem"
+        }
+      }
+    },
+    "target": {
+      "$type": "dimension",
+      "$description": "Minimum interactive touch target size.",
+      "min": {
+        "$value": {
+          "value": 2.75,
+          "unit": "rem"
+        }
+      }
+    },
+    "measure": {
+      "$type": "dimension",
+      "$description": "Maximum line length for running text.",
+      "$value": {
+        "value": 42,
+        "unit": "rem"
+      }
+    }
+  }
+}

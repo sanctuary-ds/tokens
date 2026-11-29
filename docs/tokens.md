@@ -1,6 +1,6 @@
 # Using the tokens
 
-Almost every token is a custom property prefixed `--san-`; [pigments](#pigments) and [breakpoints](#breakpoints) are the exceptions. The name is the DTCG token path joined with hyphens; a group's `$root` token takes the group's own name (`accent.$root` is `--san-accent`).
+Almost every token is a custom property prefixed `--san-`; [pigments](#pigments) (`--_san-pigment-*`), harmony stops (`--_san-harmony-*`) and [breakpoints](#breakpoints) are the exceptions. The name is the DTCG token path joined with hyphens; a group's `$root` token takes the group's own name (`accent.$root` is `--san-accent`).
 
 ## Quick path
 
@@ -10,7 +10,7 @@ Almost every token is a custom property prefixed `--san-`; [pigments](#pigments)
 .button {
   background: var(--san-glaze-sheen), var(--san-glaze-bg);
   color: var(--san-glaze-fg);
-  border: var(--san-border-width-hairline) solid var(--san-glaze-border);
+  border: var(--san-border-width-sm) solid var(--san-glaze-border);
   border-radius: var(--san-radius-sm);
   box-shadow: var(--san-glaze-glow), var(--san-elevation-1);
   backdrop-filter: var(--san-glaze-blur);
@@ -27,13 +27,26 @@ The entire stylesheet is wrapped in `@layer sanctuary.tokens`, so unlayered appl
 
 ## The groups
 
-The [token reference](https://sanctuary-ds.github.io/docs/tokens) on the site lists every token and custom property, with its value in each flavor. It is generated from this package, so it always matches the version the site documents. It is organized by group: [stone, ink and lead](https://sanctuary-ds.github.io/docs/tokens#stone), [glass](https://sanctuary-ds.github.io/docs/tokens#glass), [accent](https://sanctuary-ds.github.io/docs/tokens#accent), [status](https://sanctuary-ds.github.io/docs/tokens#status), [syntax](https://sanctuary-ds.github.io/docs/tokens#syntax), [terminal](https://sanctuary-ds.github.io/docs/tokens#terminal), [named windows](https://sanctuary-ds.github.io/docs/tokens#windows), [pigments](https://sanctuary-ds.github.io/docs/tokens#pigments) and the foundations, from [space](https://sanctuary-ds.github.io/docs/tokens#space) to [effect](https://sanctuary-ds.github.io/docs/tokens#effect). What each glass role is for, and which pairs are safe for text, is explained in [Color](https://sanctuary-ds.github.io/docs/foundations/color) and [Accessibility](https://sanctuary-ds.github.io/docs/accessibility).
+The [token reference](https://sanctuary-ds.github.io/docs/tokens) on the site lists every token and custom property, with its value in each flavor. It is generated from this package, so it always matches the version the site documents. It is organized by group: [stone, ink and border](https://sanctuary-ds.github.io/docs/tokens#stone), [glass](https://sanctuary-ds.github.io/docs/tokens#glass), [accent](https://sanctuary-ds.github.io/docs/tokens#accent), [status](https://sanctuary-ds.github.io/docs/tokens#status), [syntax](https://sanctuary-ds.github.io/docs/tokens#syntax), [terminal](https://sanctuary-ds.github.io/docs/tokens#terminal), [named windows](https://sanctuary-ds.github.io/docs/tokens#windows), [pigments](https://sanctuary-ds.github.io/docs/tokens#pigments) and the foundations, from [space](https://sanctuary-ds.github.io/docs/tokens#space) to [effect](https://sanctuary-ds.github.io/docs/tokens#effect). What each glass role is for, and which pairs are safe for text, is explained in [Color](https://sanctuary-ds.github.io/docs/foundations/color) and [Accessibility](https://sanctuary-ds.github.io/docs/accessibility).
 
 The notes below cover what the reference does not: how to read the tokens that are not custom properties, and what the stylesheet does for you.
 
 ### Pigments
 
-The raw ramps are not custom properties you can rely on: the stylesheet declares them as private `--_san-pigment-<p>-<tone>` to build the glass, and they can change in any release. Use a glass role (`--san-glass-<p>`, `-lume`, `-ink`, `-pane`, `-on`, `-on-pane`) in an interface. For illustration and data, read the ramps from `@sanctuary-ds/tokens/palette` (`pigments.<p>.tones`) or `tokens/pigment.tokens.json`.
+The raw ramps are not custom properties you can rely on: the stylesheet declares them as private `--_san-pigment-<p>-<tone>` (and `--_san-harmony-*` for window stops) to build the glass, and they can change in any release. Use a glass role (`--san-glass-<p>`, `-lume`, `-text`, `-container`, `-on`, `-on-container`) in an interface. For illustration and data, read the ramps from `@sanctuary-ds/tokens/palette` (`pigments.<p>.tones`) or `tokens/pigment.tokens.json`.
+
+### Glass, accent and status roles
+
+Every glass pigment, `accent`, and status (`danger`, `warning`, `success`, `info`) exposes the same six roles:
+
+| Role | Custom property suffix | Purpose |
+|------|------------------------|---------|
+| `$root` | *(group name)* | Primary fill for high-emphasis surfaces and solid controls |
+| `on` | `-on` | Text and icons placed on `$root` (4.5:1+ contrast) |
+| `container` | `-container` | Tinted surface for lower-emphasis badges, banners, and selections |
+| `on-container` | `-on-container` | Text and icons placed on `container` (4.5:1+ contrast) |
+| `text` | `-text` | Colored text and icons placed directly on stone surfaces (4.5:1+ contrast) |
+| `lume` | `-lume` | Soft highlight tint used for glass sheens, casts, and decorative light |
 
 ### Accent and status
 
@@ -72,13 +85,17 @@ Disabled styling separates neutral controls from glazed controls and icons:
 - **Neutral controls** use solid or pre-mixed semantic tokens (`--san-text-disabled`, `--san-surface-disabled`, `--san-border-disabled`) without setting CSS `opacity`, so nested elements never stack transparency.
 - **Glazed controls and icons** use the opacity primitives `--san-opacity-disabled-content` (`0.38`) and `--san-opacity-disabled-container` (`0.12`).
 
-Selection uses `--san-selection-bg` (`var(--san-accent-pane)`) and `--san-selection-fg` (`var(--san-accent-on-pane)`), emitted in the theming scope so nested `[data-san-accent]` overrides re-evaluate both cleanly.
+Selection uses `--san-selection-bg` (`var(--san-accent-container)`) and `--san-selection-fg` (`var(--san-accent-on-container)`), emitted in the theming scope so nested `[data-san-accent]` overrides re-evaluate both cleanly.
 
-### Typography and spacing
+### Typography, sizing and borders
 
 Every typography role emits the `font` shorthand (`--san-type-<role>`) and tracking (`--san-type-<role>-tracking`), plus atomic properties for Shadow DOM or partial overrides: `--san-type-<role>-family`, `--san-type-<role>-size`, `--san-type-<role>-line-height`, and `--san-type-<role>-weight`.
 
-The 4px spacing scale includes intermediate steps `--san-space-1-5` (`0.375rem` / 6px) and `--san-space-2-5` (`0.625rem` / 10px) for dense controls and icon-label gaps.
+The 4px spacing scale includes `--san-space-px` (`1px`), `--san-space-0-5` (`0.125rem` / 2px), `--san-space-1-5` (`0.375rem` / 6px), and `--san-space-2-5` (`0.625rem` / 10px) for dense controls and icon-label gaps. Component and layout dimensions live separately in `tokens/foundation/size.tokens.json`: `--san-size-control-{xs,sm,md,lg}`, `--san-size-icon-{xs,sm,md,lg}`, `--san-size-target-min` (`2.75rem`), and `--san-size-measure` (`42rem`). Border widths use `--san-border-width-{sm,md,lg}` (`1px`, `2px`, `3px`), and pill corners use `--san-radius-full` (`9999px`).
+
+### Elevation and shapes
+
+`--san-elevation-0` emits zero-offset shadows rather than `none` so `box-shadow` transitions from level 0 to level 1+ animate smoothly without jumping. `--san-shape-lancet` and `--san-shape-ogive` are CSS-only `clip-path` polygon values (not emitted in DTCG).
 
 ### Breakpoints
 
@@ -97,7 +114,7 @@ When the visitor asks for reduced motion (`prefers-reduced-motion: reduce`), the
 | `flavor` | `lauds`, `vespers`, `compline`, `matins` | `compline` |
 | `accent` | `flavor` (keep the flavor's default) or any pigment | `flavor` |
 
-Glazing, cast, focus ring (`--san-focus-ring`, `--san-focus-ring-color`), disabled surface/border, state layers and the arch shapes are not in the token files: the format has no color functions or string type. They are defined in `src/emit/css.ts`.
+Glazing, cast, focus ring (`--san-focus-ring`, `--san-focus-ring-color`), disabled surface/border, state layers and the CSS-only arch shapes (`--san-shape-lancet`, `--san-shape-ogive` `clip-path` polygons) are not in the token files: the format has no color functions or string type. They are defined in `src/emit/css.ts`.
 
 ## Using the plain palette
 
@@ -116,7 +133,7 @@ Each top-level key below is a named export of the module:
   "pigments": { "cobalt": { "hue": 259, "tones": { "300": "#9bc1fb" } } } }
 ```
 
-Each flavor's `colors` holds every color the stylesheet declares for that flavor, named as its custom property without `--san-`: stone, ink and lead, glass, accent, ANSI, status (`danger`, `danger-on-pane`) and syntax (`syntax-keyword`). A port reads a status from here instead of choosing the pigment behind it.
+Each flavor's `colors` holds every color the stylesheet declares for that flavor, named as its custom property without `--san-`: stone, ink and border, glass, accent, ANSI, status (`danger`, `danger-on-container`) and syntax (`syntax-keyword`). A port reads a status from here instead of choosing the pigment behind it.
 
 It also lists the named windows (`windows`), the values of `data-san-window` (`windowModes`) and the glazings (`glazings`), each with a display name and a note, so a tool can offer the same choices as the stylesheet. `defaultFlavor`, `defaultGlazing` and `defaultWindow` name what the stylesheet shows before anyone chooses.
 

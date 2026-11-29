@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.ruby.lume}"
     },
-    "ink": {
-      "$value": "{glass.ruby.ink}"
+    "text": {
+      "$value": "{glass.ruby.text}"
     },
-    "pane": {
-      "$value": "{glass.ruby.pane}"
+    "container": {
+      "$value": "{glass.ruby.container}"
     },
     "on": {
       "$value": "{glass.ruby.on}"
     },
-    "on-pane": {
-      "$value": "{glass.ruby.on-pane}"
+    "on-container": {
+      "$value": "{glass.ruby.on-container}"
     }
   }
 }
