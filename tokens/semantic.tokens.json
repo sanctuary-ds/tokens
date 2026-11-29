@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.ruby.lume}"
     },
-    "ink": {
-      "$value": "{glass.ruby.ink}"
+    "text": {
+      "$value": "{glass.ruby.text}"
     },
-    "pane": {
-      "$value": "{glass.ruby.pane}"
+    "container": {
+      "$value": "{glass.ruby.container}"
     },
     "on": {
       "$value": "{glass.ruby.on}"
     },
-    "on-pane": {
-      "$value": "{glass.ruby.on-pane}"
+    "on-container": {
+      "$value": "{glass.ruby.on-container}"
     }
   },
   "warning": {
@@ -28,17 +28,17 @@
     "lume": {
       "$value": "{glass.amber.lume}"
     },
-    "ink": {
-      "$value": "{glass.amber.ink}"
+    "text": {
+      "$value": "{glass.amber.text}"
     },
-    "pane": {
-      "$value": "{glass.amber.pane}"
+    "container": {
+      "$value": "{glass.amber.container}"
     },
     "on": {
       "$value": "{glass.amber.on}"
     },
-    "on-pane": {
-      "$value": "{glass.amber.on-pane}"
+    "on-container": {
+      "$value": "{glass.amber.on-container}"
     }
   },
   "success": {
@@ -49,17 +49,17 @@
     "lume": {
       "$value": "{glass.verdure.lume}"
     },
-    "ink": {
-      "$value": "{glass.verdure.ink}"
+    "text": {
+      "$value": "{glass.verdure.text}"
     },
-    "pane": {
-      "$value": "{glass.verdure.pane}"
+    "container": {
+      "$value": "{glass.verdure.container}"
     },
     "on": {
       "$value": "{glass.verdure.on}"
     },
-    "on-pane": {
-      "$value": "{glass.verdure.on-pane}"
+    "on-container": {
+      "$value": "{glass.verdure.on-container}"
     }
   },
   "info": {
@@ -70,26 +70,26 @@
     "lume": {
       "$value": "{glass.azure.lume}"
     },
-    "ink": {
-      "$value": "{glass.azure.ink}"
+    "text": {
+      "$value": "{glass.azure.text}"
     },
-    "pane": {
-      "$value": "{glass.azure.pane}"
+    "container": {
+      "$value": "{glass.azure.container}"
     },
     "on": {
       "$value": "{glass.azure.on}"
     },
-    "on-pane": {
-      "$value": "{glass.azure.on-pane}"
+    "on-container": {
+      "$value": "{glass.azure.on-container}"
     }
   },
   "selection": {
     "$type": "color",
     "bg": {
-      "$value": "{accent.pane}"
+      "$value": "{accent.container}"
     },
     "fg": {
-      "$value": "{accent.on-pane}"
+      "$value": "{accent.on-container}"
     }
   },
   "syntax": {

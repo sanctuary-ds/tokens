@@ -240,16 +240,16 @@
       "lume": {
         "$value": "{pigment.ruby.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.ruby.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.ruby.100}"
       },
       "on": {
         "$value": "{pigment.ruby.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.ruby.800}"
       }
     },
@@ -260,16 +260,16 @@
       "lume": {
         "$value": "{pigment.ember.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.ember.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.ember.100}"
       },
       "on": {
         "$value": "{pigment.ember.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.ember.800}"
       }
     },
@@ -280,16 +280,16 @@
       "lume": {
         "$value": "{pigment.amber.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.amber.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.amber.100}"
       },
       "on": {
         "$value": "{pigment.amber.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.amber.800}"
       }
     },
@@ -300,16 +300,16 @@
       "lume": {
         "$value": "{pigment.gilt.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.gilt.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.gilt.100}"
       },
       "on": {
         "$value": "{pigment.gilt.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.gilt.800}"
       }
     },
@@ -320,16 +320,16 @@
       "lume": {
         "$value": "{pigment.verdure.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.verdure.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.verdure.100}"
       },
       "on": {
         "$value": "{pigment.verdure.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.verdure.800}"
       }
     },
@@ -340,16 +340,16 @@
       "lume": {
         "$value": "{pigment.viridian.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.viridian.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.viridian.100}"
       },
       "on": {
         "$value": "{pigment.viridian.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.viridian.800}"
       }
     },
@@ -360,16 +360,16 @@
       "lume": {
         "$value": "{pigment.azure.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.azure.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.azure.100}"
       },
       "on": {
         "$value": "{pigment.azure.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.azure.800}"
       }
     },
@@ -380,16 +380,16 @@
       "lume": {
         "$value": "{pigment.cobalt.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.cobalt.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.cobalt.100}"
       },
       "on": {
         "$value": "{pigment.cobalt.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.cobalt.800}"
       }
     },
@@ -400,16 +400,16 @@
       "lume": {
         "$value": "{pigment.indigo.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.indigo.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.indigo.100}"
       },
       "on": {
         "$value": "{pigment.indigo.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.indigo.800}"
       }
     },
@@ -420,16 +420,16 @@
       "lume": {
         "$value": "{pigment.amethyst.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.amethyst.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.amethyst.100}"
       },
       "on": {
         "$value": "{pigment.amethyst.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.amethyst.800}"
       }
     },
@@ -440,16 +440,16 @@
       "lume": {
         "$value": "{pigment.murrey.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.murrey.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.murrey.100}"
       },
       "on": {
         "$value": "{pigment.murrey.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.murrey.800}"
       }
     },
@@ -460,16 +460,16 @@
       "lume": {
         "$value": "{pigment.rose.400}"
       },
-      "ink": {
+      "text": {
         "$value": "{pigment.rose.700}"
       },
-      "pane": {
+      "container": {
         "$value": "{pigment.rose.100}"
       },
       "on": {
         "$value": "{pigment.rose.50}"
       },
-      "on-pane": {
+      "on-container": {
         "$value": "{pigment.rose.800}"
       }
     }
@@ -482,17 +482,17 @@
     "lume": {
       "$value": "{glass.cobalt.lume}"
     },
-    "ink": {
-      "$value": "{glass.cobalt.ink}"
+    "text": {
+      "$value": "{glass.cobalt.text}"
     },
-    "pane": {
-      "$value": "{glass.cobalt.pane}"
+    "container": {
+      "$value": "{glass.cobalt.container}"
     },
     "on": {
       "$value": "{glass.cobalt.on}"
     },
-    "on-pane": {
-      "$value": "{glass.cobalt.on-pane}"
+    "on-container": {
+      "$value": "{glass.cobalt.on-container}"
     }
   },
   "ansi": {

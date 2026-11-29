@@ -110,8 +110,8 @@ function semanticFile(palette: Palette): TokenNode {
   );
   const selection: TokenNode = {
     $type: 'color',
-    bg: { $value: '{accent.pane}' },
-    fg: { $value: '{accent.on-pane}' },
+    bg: { $value: '{accent.container}' },
+    fg: { $value: '{accent.on-container}' },
   };
   const syntax: TokenNode = { $type: 'color' };
   for (const [name, target] of Object.entries(SYNTAX)) syntax[name] = { $value: `{${target}}` };

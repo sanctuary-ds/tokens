@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.rose.lume}"
     },
-    "ink": {
-      "$value": "{glass.rose.ink}"
+    "text": {
+      "$value": "{glass.rose.text}"
     },
-    "pane": {
-      "$value": "{glass.rose.pane}"
+    "container": {
+      "$value": "{glass.rose.container}"
     },
     "on": {
       "$value": "{glass.rose.on}"
     },
-    "on-pane": {
-      "$value": "{glass.rose.on-pane}"
+    "on-container": {
+      "$value": "{glass.rose.on-container}"
     }
   }
 }

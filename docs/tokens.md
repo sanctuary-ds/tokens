@@ -33,7 +33,7 @@ The notes below cover what the reference does not: how to read the tokens that a
 
 ### Pigments
 
-The raw ramps are not custom properties you can rely on: the stylesheet declares them as private `--_san-pigment-<p>-<tone>` to build the glass, and they can change in any release. Use a glass role (`--san-glass-<p>`, `-lume`, `-ink`, `-pane`, `-on`, `-on-pane`) in an interface. For illustration and data, read the ramps from `@sanctuary-ds/tokens/palette` (`pigments.<p>.tones`) or `tokens/pigment.tokens.json`.
+The raw ramps are not custom properties you can rely on: the stylesheet declares them as private `--_san-pigment-<p>-<tone>` to build the glass, and they can change in any release. Use a glass role (`--san-glass-<p>`, `-lume`, `-text`, `-container`, `-on`, `-on-container`) in an interface. For illustration and data, read the ramps from `@sanctuary-ds/tokens/palette` (`pigments.<p>.tones`) or `tokens/pigment.tokens.json`.
 
 ### Accent and status
 
@@ -72,7 +72,7 @@ Disabled styling separates neutral controls from glazed controls and icons:
 - **Neutral controls** use solid or pre-mixed semantic tokens (`--san-text-disabled`, `--san-surface-disabled`, `--san-border-disabled`) without setting CSS `opacity`, so nested elements never stack transparency.
 - **Glazed controls and icons** use the opacity primitives `--san-opacity-disabled-content` (`0.38`) and `--san-opacity-disabled-container` (`0.12`).
 
-Selection uses `--san-selection-bg` (`var(--san-accent-pane)`) and `--san-selection-fg` (`var(--san-accent-on-pane)`), emitted in the theming scope so nested `[data-san-accent]` overrides re-evaluate both cleanly.
+Selection uses `--san-selection-bg` (`var(--san-accent-container)`) and `--san-selection-fg` (`var(--san-accent-on-container)`), emitted in the theming scope so nested `[data-san-accent]` overrides re-evaluate both cleanly.
 
 ### Typography and spacing
 
@@ -116,7 +116,7 @@ Each top-level key below is a named export of the module:
   "pigments": { "cobalt": { "hue": 259, "tones": { "300": "#9bc1fb" } } } }
 ```
 
-Each flavor's `colors` holds every color the stylesheet declares for that flavor, named as its custom property without `--san-`: stone, ink and border, glass, accent, ANSI, status (`danger`, `danger-on-pane`) and syntax (`syntax-keyword`). A port reads a status from here instead of choosing the pigment behind it.
+Each flavor's `colors` holds every color the stylesheet declares for that flavor, named as its custom property without `--san-`: stone, ink and border, glass, accent, ANSI, status (`danger`, `danger-on-container`) and syntax (`syntax-keyword`). A port reads a status from here instead of choosing the pigment behind it.
 
 It also lists the named windows (`windows`), the values of `data-san-window` (`windowModes`) and the glazings (`glazings`), each with a display name and a note, so a tool can offer the same choices as the stylesheet. `defaultFlavor`, `defaultGlazing` and `defaultWindow` name what the stylesheet shows before anyone chooses.
 

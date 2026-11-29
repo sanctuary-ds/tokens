@@ -19,7 +19,7 @@ interface PigmentDef extends Tint {
 }
 
 /** The roles every pigment plays in a flavor's glass; the `Role` type comes from this list. */
-export const GLASS_ROLES = ['$root', 'lume', 'ink', 'pane', 'on', 'on-pane'] as const;
+export const GLASS_ROLES = ['$root', 'lume', 'text', 'container', 'on', 'on-container'] as const;
 
 export type Role = (typeof GLASS_ROLES)[number];
 
@@ -79,9 +79,9 @@ export type PigmentId = keyof typeof PIGMENTS;
 
 // Which tone of a pigment plays each glass role, by flavor mode.
 const ROLE_TONES: Record<'dark' | 'abyss' | 'light', Record<Role, Tone>> = {
-  dark: { $root: 300, lume: 200, ink: 200, pane: 800, on: 950, 'on-pane': 100 },
-  abyss: { $root: 400, lume: 300, ink: 300, pane: 900, on: 950, 'on-pane': 200 },
-  light: { $root: 600, lume: 400, ink: 700, pane: 100, on: 50, 'on-pane': 800 },
+  dark: { $root: 300, lume: 200, text: 200, container: 800, on: 950, 'on-container': 100 },
+  abyss: { $root: 400, lume: 300, text: 300, container: 900, on: 950, 'on-container': 200 },
+  light: { $root: 600, lume: 400, text: 700, container: 100, on: 50, 'on-container': 800 },
 };
 
 // Flavors are the canonical hours: the same building under four different lights.
@@ -168,7 +168,7 @@ export type WindowId = keyof typeof WINDOWS;
 
 // Window modes: how the cast light follows the accent, set with data-san-window. Mono is the default.
 export const WINDOW_MODES = {
-  mono: { name: 'Mono', source: 'one pigment', note: 'Pane, glass and lume of the current accent. The default.' },
+  mono: { name: 'Mono', source: 'one pigment', note: 'Container, glass and lume of the current accent. The default.' },
   harmonic: { name: 'Harmonic', source: 'accent and neighbours', note: 'The accent leaded with the pigments on either side of it.' },
 };
 export type WindowModeId = keyof typeof WINDOW_MODES;

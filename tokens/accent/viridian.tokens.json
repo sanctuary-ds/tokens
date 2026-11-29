@@ -7,17 +7,17 @@
     "lume": {
       "$value": "{glass.viridian.lume}"
     },
-    "ink": {
-      "$value": "{glass.viridian.ink}"
+    "text": {
+      "$value": "{glass.viridian.text}"
     },
-    "pane": {
-      "$value": "{glass.viridian.pane}"
+    "container": {
+      "$value": "{glass.viridian.container}"
     },
     "on": {
       "$value": "{glass.viridian.on}"
     },
-    "on-pane": {
-      "$value": "{glass.viridian.on-pane}"
+    "on-container": {
+      "$value": "{glass.viridian.on-container}"
     }
   }
 }
