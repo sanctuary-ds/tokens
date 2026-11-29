@@ -2,6 +2,23 @@
 
 Entries for 0.1.0 and 0.1.1 were generated from the commit history after those releases, with the rules release-please applies from 0.2.0 on.
 
+## [0.5.0](https://github.com/sanctuary-ds/tokens/compare/v0.4.0...v0.5.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* **color:** rename glass roles pane/on-pane/ink to container/on-container/text
+* **color:** unify lead color roles under border (subtle, default, strong, came)
+* **foundation:** standardize border widths (sm/md/lg), space (px/0-5), and radius-full (9999px)
+* **size:** add control-xs, icon-xs, target-min and move size to foundation/size.tokens.json
+
+### Features
+
+* **color:** rename glass roles pane/on-pane/ink to container/on-container/text ([c3292d2](https://github.com/sanctuary-ds/tokens/commit/c3292d243ac8a13ea9174eacec656f9d003ea3a5))
+* **color:** unify lead color roles under border (subtle, default, strong, came) ([416d0f0](https://github.com/sanctuary-ds/tokens/commit/416d0f05dc58485c492bd3f7de508ee03737399a))
+* **foundation:** standardize border widths (sm/md/lg), space (px/0-5), and radius-full (9999px) ([72f34ff](https://github.com/sanctuary-ds/tokens/commit/72f34ff872c0efe0ad8b3d113a16f40d16c3028b))
+* **size:** add control-xs, icon-xs, target-min and move size to foundation/size.tokens.json ([322e228](https://github.com/sanctuary-ds/tokens/commit/322e2285669f643c5e335d1cfc8db990eaafb07e))
+
 ## [0.4.0](https://github.com/sanctuary-ds/tokens/compare/v0.3.2...v0.4.0) (2026-11-20)
 
 
