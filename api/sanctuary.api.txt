@@ -45,7 +45,11 @@ css --san-ansi-yellow
 css --san-blur-lg
 css --san-blur-md
 css --san-blur-sm
+css --san-border
+css --san-border-came
 css --san-border-disabled
+css --san-border-strong
+css --san-border-subtle
 css --san-border-width-lg
 css --san-border-width-md
 css --san-border-width-sm
@@ -191,10 +195,6 @@ css --san-info-lume
 css --san-info-on
 css --san-info-on-pane
 css --san-info-pane
-css --san-lead
-css --san-lead-came
-css --san-lead-soft
-css --san-lead-strong
 css --san-light
 css --san-opacity-disabled-container
 css --san-opacity-disabled-content
@@ -509,6 +509,14 @@ palette flavors.<flavor>.colors.ansi-white.hex
 palette flavors.<flavor>.colors.ansi-white.oklch
 palette flavors.<flavor>.colors.ansi-yellow.hex
 palette flavors.<flavor>.colors.ansi-yellow.oklch
+palette flavors.<flavor>.colors.border-came.hex
+palette flavors.<flavor>.colors.border-came.oklch
+palette flavors.<flavor>.colors.border-strong.hex
+palette flavors.<flavor>.colors.border-strong.oklch
+palette flavors.<flavor>.colors.border-subtle.hex
+palette flavors.<flavor>.colors.border-subtle.oklch
+palette flavors.<flavor>.colors.border.hex
+palette flavors.<flavor>.colors.border.oklch
 palette flavors.<flavor>.colors.danger-ink.hex
 palette flavors.<flavor>.colors.danger-ink.oklch
 palette flavors.<flavor>.colors.danger-lume.hex
@@ -677,14 +685,6 @@ palette flavors.<flavor>.colors.info-pane.hex
 palette flavors.<flavor>.colors.info-pane.oklch
 palette flavors.<flavor>.colors.info.hex
 palette flavors.<flavor>.colors.info.oklch
-palette flavors.<flavor>.colors.lead-came.hex
-palette flavors.<flavor>.colors.lead-came.oklch
-palette flavors.<flavor>.colors.lead-soft.hex
-palette flavors.<flavor>.colors.lead-soft.oklch
-palette flavors.<flavor>.colors.lead-strong.hex
-palette flavors.<flavor>.colors.lead-strong.oklch
-palette flavors.<flavor>.colors.lead.hex
-palette flavors.<flavor>.colors.lead.oklch
 palette flavors.<flavor>.colors.scrim.alpha
 palette flavors.<flavor>.colors.scrim.hex
 palette flavors.<flavor>.colors.scrim.oklch
@@ -862,6 +862,10 @@ token flavor/<flavor>.tokens.json ansi.magenta
 token flavor/<flavor>.tokens.json ansi.red
 token flavor/<flavor>.tokens.json ansi.white
 token flavor/<flavor>.tokens.json ansi.yellow
+token flavor/<flavor>.tokens.json border.$root
+token flavor/<flavor>.tokens.json border.came
+token flavor/<flavor>.tokens.json border.strong
+token flavor/<flavor>.tokens.json border.subtle
 token flavor/<flavor>.tokens.json glass.amber.$root
 token flavor/<flavor>.tokens.json glass.amber.ink
 token flavor/<flavor>.tokens.json glass.amber.lume
@@ -934,10 +938,6 @@ token flavor/<flavor>.tokens.json glass.viridian.lume
 token flavor/<flavor>.tokens.json glass.viridian.on
 token flavor/<flavor>.tokens.json glass.viridian.on-pane
 token flavor/<flavor>.tokens.json glass.viridian.pane
-token flavor/<flavor>.tokens.json lead.$root
-token flavor/<flavor>.tokens.json lead.came
-token flavor/<flavor>.tokens.json lead.soft
-token flavor/<flavor>.tokens.json lead.strong
 token flavor/<flavor>.tokens.json scrim
 token flavor/<flavor>.tokens.json surface.$root
 token flavor/<flavor>.tokens.json surface.inverse

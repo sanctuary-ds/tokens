@@ -525,7 +525,7 @@ test('disabled surface/border and selection tokens are emitted in ANY_SCOPE and 
     'missing --san-surface-disabled in ANY_SCOPE',
   );
   assert.ok(
-    anyScope.includes('--san-border-disabled: color-mix(in oklab, var(--san-lead-strong) calc(var(--san-opacity-disabled-content) * 100%), transparent);'),
+    anyScope.includes('--san-border-disabled: color-mix(in oklab, var(--san-border-strong) calc(var(--san-opacity-disabled-content) * 100%), transparent);'),
     'missing --san-border-disabled in ANY_SCOPE',
   );
   assert.ok(anyScope.includes('--san-selection-bg: var(--san-accent-pane);'), 'missing --san-selection-bg in ANY_SCOPE');
@@ -605,4 +605,41 @@ test('foundation units and naming cleanup: border.width (sm/md/lg), space (px in
     radius: Record<string, { $value?: { value: number; unit: string } }>;
   };
   assert.deepEqual(shapeFile.radius.full.$value, { value: 9999, unit: 'px' });
+});
+
+test('border color roles replace lead and coexist with border.width in DTCG, CSS, and palette.json', () => {
+  const css = emitCss(palette, tokens);
+  assert.match(css, /--san-border:/);
+  assert.match(css, /--san-border-subtle:/);
+  assert.match(css, /--san-border-strong:/);
+  assert.match(css, /--san-border-came:/);
+  assert.match(css, /--san-border-width-sm: 1px;/);
+  assert.doesNotMatch(css, /--san-lead\b|--san-lead-/);
+
+  const shapeFile = tokens.files['foundation/shape.tokens.json'] as {
+    border: { width: Record<string, { $value?: { value: number; unit: string } }> };
+  };
+  assert.deepEqual(shapeFile.border.width.sm.$value, { value: 1, unit: 'px' });
+
+  for (const flavor of flavorIds) {
+    const flavorTree = tokens.files[`flavor/${flavor}.tokens.json`] as {
+      border: Record<string, unknown>;
+    };
+    assert.ok('border' in flavorTree, `${flavor} DTCG missing border group`);
+    assert.ok(!('lead' in flavorTree), `${flavor} DTCG still has lead group`);
+    assert.deepEqual(
+      Object.keys(flavorTree.border).filter((k) => k === '$root' || !k.startsWith('$')),
+      ['subtle', '$root', 'strong', 'came'],
+    );
+
+    const colors = data.flavors[flavor].colors as Record<string, unknown>;
+    for (const key of ['border', 'border-subtle', 'border-strong', 'border-came']) {
+      assert.ok(key in colors, `${flavor} palette.json missing ${key}`);
+    }
+    assert.equal(
+      Object.keys(colors).some((k) => k === 'lead' || k.startsWith('lead-')),
+      false,
+      `${flavor} palette.json still has lead* keys`,
+    );
+  }
 });

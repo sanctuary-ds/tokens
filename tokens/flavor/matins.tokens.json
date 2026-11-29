@@ -144,9 +144,9 @@
       }
     }
   },
-  "lead": {
+  "border": {
     "$type": "color",
-    "soft": {
+    "subtle": {
       "$value": {
         "colorSpace": "oklch",
         "components": [
@@ -540,7 +540,7 @@
       "$value": "{text.muted}"
     },
     "bright-black": {
-      "$value": "{lead.strong}"
+      "$value": "{border.strong}"
     },
     "bright-white": {
       "$value": "{text.$root}"

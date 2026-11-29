@@ -62,7 +62,7 @@ The first ports are the applications of a real desktop, so each one is tested wh
 | Concept | On the desktop |
 |---------|----------------|
 | Stone | Terminal and bar backgrounds |
-| Lead | Inactive window borders, gaps |
+| Border | Inactive window borders, gaps |
 | Accent | Active window border, cursor, focused workspace |
 | Flashed glazing | Blur and transparency of the compositor, tinted by the accent |
 | Cast | Colored window shadow or glow on the active window |

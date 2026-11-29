@@ -70,8 +70,8 @@ function pigmentFile(palette: Palette) {
 function ansi(scheme: string) {
   const neutrals =
     scheme === 'dark'
-      ? { black: '{surface.raised-3}', white: '{text.muted}', 'bright-black': '{lead.strong}', 'bright-white': '{text.$root}' }
-      : { black: '{text.muted}', white: '{lead.$root}', 'bright-black': '{text.subtle}', 'bright-white': '{lead.soft}' };
+      ? { black: '{surface.raised-3}', white: '{text.muted}', 'bright-black': '{border.strong}', 'bright-white': '{text.$root}' }
+      : { black: '{text.muted}', white: '{border.$root}', 'bright-black': '{text.subtle}', 'bright-white': '{border.subtle}' };
   const hues = { red: 'ruby', green: 'verdure', yellow: 'gilt', blue: 'cobalt', magenta: 'amethyst', cyan: 'viridian' };
   const tokens: Record<string, TokenNode> = {};
   for (const [name, pigment] of Object.entries(hues)) {
@@ -95,7 +95,7 @@ function flavorFile(flavor: Palette['flavors'][string]): TokenNode {
     $extensions: { 'dev.sanctuary': { scheme: flavor.scheme, defaultAccent: flavor.accent } },
     surface: { $type: 'color', ...colorGroup(colors.surface) },
     text: { $type: 'color', ...colorGroup(colors.text) },
-    lead: { $type: 'color', ...colorGroup(colors.lead) },
+    border: { $type: 'color', ...colorGroup(colors.border) },
     umbra: { $type: 'color', ...colorGroup(colors.umbra) },
     scrim: { $type: 'color', $value: dtcgColor(colors.scrim) },
     glass: { $type: 'color', ...glass },
