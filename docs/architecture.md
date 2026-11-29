@@ -83,7 +83,7 @@ Known limit: when the *same* axis is nested twice with a different axis in betwe
 
 ## Browser support
 
-The stylesheet relies on `oklch()`, `color-mix()` and `:is()`, all widely available since 2023.
+The stylesheet relies on `@layer`, `oklch()`, `color-mix()` and `:is()` (widely available 2022–2023), plus `light-dark()` (Baseline 2024).
 
 ## Testing
 
