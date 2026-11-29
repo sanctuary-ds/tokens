@@ -10,6 +10,9 @@
           "$ref": "foundation/space.tokens.json"
         },
         {
+          "$ref": "foundation/size.tokens.json"
+        },
+        {
           "$ref": "foundation/layout.tokens.json"
         },
         {

@@ -109,57 +109,5 @@
         "unit": "rem"
       }
     }
-  },
-  "size": {
-    "control": {
-      "$type": "dimension",
-      "sm": {
-        "$value": {
-          "value": 2,
-          "unit": "rem"
-        }
-      },
-      "md": {
-        "$value": {
-          "value": 2.5,
-          "unit": "rem"
-        }
-      },
-      "lg": {
-        "$value": {
-          "value": 3,
-          "unit": "rem"
-        }
-      }
-    },
-    "icon": {
-      "$type": "dimension",
-      "sm": {
-        "$value": {
-          "value": 1,
-          "unit": "rem"
-        }
-      },
-      "md": {
-        "$value": {
-          "value": 1.25,
-          "unit": "rem"
-        }
-      },
-      "lg": {
-        "$value": {
-          "value": 1.5,
-          "unit": "rem"
-        }
-      }
-    },
-    "measure": {
-      "$type": "dimension",
-      "$description": "Maximum line length for running text.",
-      "$value": {
-        "value": 42,
-        "unit": "rem"
-      }
-    }
   }
 }

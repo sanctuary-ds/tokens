@@ -19,8 +19,13 @@ const space = group(
 );
 
 const size = {
-  control: group('dimension', { sm: 2, md: 2.5, lg: 3 }, rem),
-  icon: group('dimension', { sm: 1, md: 1.25, lg: 1.5 }, rem),
+  control: group('dimension', { xs: 1.5, sm: 2, md: 2.5, lg: 3 }, rem),
+  icon: group('dimension', { xs: 0.75, sm: 1, md: 1.25, lg: 1.5 }, rem),
+  target: {
+    $type: 'dimension',
+    $description: 'Minimum interactive touch target size.',
+    min: { $value: rem(2.75) },
+  },
   measure: { $type: 'dimension', $description: 'Maximum line length for running text.', $value: rem(42) },
 };
 
@@ -150,7 +155,8 @@ const focus = {
 const z = group('number', { base: 0, raised: 10, sticky: 100, overlay: 200, modal: 300, toast: 400, tooltip: 500 });
 
 export const FOUNDATION_FILES = {
-  'foundation/space.tokens.json': { space, size },
+  'foundation/space.tokens.json': { space },
+  'foundation/size.tokens.json': { size },
   'foundation/layout.tokens.json': { breakpoint, z },
   'foundation/shape.tokens.json': { radius, border },
   'foundation/typography.tokens.json': { font, type },

@@ -216,10 +216,13 @@ css --san-shape-ogive
 css --san-size-control-lg
 css --san-size-control-md
 css --san-size-control-sm
+css --san-size-control-xs
 css --san-size-icon-lg
 css --san-size-icon-md
 css --san-size-icon-sm
+css --san-size-icon-xs
 css --san-size-measure
+css --san-size-target-min
 css --san-space-0
 css --san-space-1
 css --san-space-1-5
@@ -451,6 +454,7 @@ file tokens/foundation/elevation.tokens.json
 file tokens/foundation/layout.tokens.json
 file tokens/foundation/motion.tokens.json
 file tokens/foundation/shape.tokens.json
+file tokens/foundation/size.tokens.json
 file tokens/foundation/space.tokens.json
 file tokens/foundation/typography.tokens.json
 file tokens/pigment.tokens.json
@@ -997,13 +1001,16 @@ token foundation/shape.tokens.json radius.none
 token foundation/shape.tokens.json radius.sm
 token foundation/shape.tokens.json radius.xl
 token foundation/shape.tokens.json radius.xs
-token foundation/space.tokens.json size.control.lg
-token foundation/space.tokens.json size.control.md
-token foundation/space.tokens.json size.control.sm
-token foundation/space.tokens.json size.icon.lg
-token foundation/space.tokens.json size.icon.md
-token foundation/space.tokens.json size.icon.sm
-token foundation/space.tokens.json size.measure
+token foundation/size.tokens.json size.control.lg
+token foundation/size.tokens.json size.control.md
+token foundation/size.tokens.json size.control.sm
+token foundation/size.tokens.json size.control.xs
+token foundation/size.tokens.json size.icon.lg
+token foundation/size.tokens.json size.icon.md
+token foundation/size.tokens.json size.icon.sm
+token foundation/size.tokens.json size.icon.xs
+token foundation/size.tokens.json size.measure
+token foundation/size.tokens.json size.target.min
 token foundation/space.tokens.json space.0
 token foundation/space.tokens.json space.1
 token foundation/space.tokens.json space.1-5
