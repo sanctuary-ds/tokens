@@ -54,7 +54,7 @@ Each flavor's default accent is kept off the four status pigments (danger is rub
 
 ### Light
 
-Glazing, cast, focus ring, state layers, disabled surface/border, selection and the window that follows the accent (`--san-window`, with its stops `-a` to `-c`) are computed by the stylesheet from the active flavor, accent, glazing and window setting, so they exist as derived custom properties rather than standalone DTCG values. The named windows and elevation are in both. A state layer (`--san-state-layer-<state>`) is `currentColor` at `--san-opacity-<state>`, so it follows the content color and the opacity token.
+Glazing, cast, focus ring, state layers, disabled surface/border, selection and the window that follows the accent (`--san-window`, with its stops `-a` to `-c`) are computed by the stylesheet from the active flavor, accent, glazing and window setting, so they exist as derived custom properties rather than standalone DTCG values. The named windows and elevation are in both. A state layer (`--san-state-layer-<state>`) is `currentColor` at `--san-opacity-<state>`, so it follows the content color and the opacity token; [State layers](#state-layers) explains where each part resolves.
 
 For Shadow DOM components that need a fixed status look regardless of the surrounding accent, every status (`danger`, `warning`, `success`, `info`) also gets pre-derived glazing and cast tokens: `--san-<status>-glaze-{bg,bg-hover,fg,border,sheen,glow,blur}` and `--san-<status>-cast-{sm,md,lg}`. They follow the active flavor and `data-san-glazing` attribute alongside `--san-glaze-*` and `--san-cast-*`.
 
@@ -77,6 +77,40 @@ Focus indicators use native `outline` rather than `box-shadow`, so they remain v
   outline-offset: var(--san-focus-ring-offset);
 }
 ```
+
+### State layers
+
+`--san-state-layer-hover`, `-focus` and `-pressed` are `color-mix(in oklab, currentColor calc(var(--san-opacity-<state>) * 100%), transparent)`. The two parts resolve in different places:
+
+- `var(--san-opacity-<state>)` is substituted where the token is declared: the theming scope (`:root`, `[data-san-flavor]`, `[data-san-accent]`, `[data-san-glazing]`, `[data-san-window]`). Setting `--san-opacity-hover` on any other element does not change the layer below it; there, redeclare the layer or compose it from the opacity token.
+- `currentColor` is kept as a keyword and resolves on the element that uses the token, so the layer takes that element's `color`.
+
+To tint the layer with a color other than the text, set `color` on the element that paints it (for example its `::before`) instead of composing a new mix from `--san-opacity-*`:
+
+```css
+.control {
+  position: relative;
+}
+
+.control::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  color: var(--san-accent); /* the layer's tint; the label keeps its own color */
+  pointer-events: none;
+}
+
+.control:hover::before {
+  background-color: var(--san-state-layer-hover);
+}
+
+.control:active::before {
+  background-color: var(--san-state-layer-pressed);
+}
+```
+
+The layer is a non-essential tint: never carry state with it alone. In `forced-colors: active` the browser forces `background-color` to a system color and keeps only its alpha, so the layer is close to invisible there; hide it and paint a system color pair (`Highlight` / `HighlightText`) for states that must stay visible, such as a highlighted menu item. Focus is shown by the [focus ring](#focus-ring); `--san-state-layer-focus` is an optional extra tint that Sanctuary components do not use today (a keyboard-highlighted item uses the hover level).
 
 ### Disabled and selection
 
